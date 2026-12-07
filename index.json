@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T17:55:16.427Z",
-  "pipelineCommit": "8a48a01e52cc583d796dbe31b247b05a99229a5a",
+  "generatedAt": "2026-12-07T20:28:43.167Z",
+  "pipelineCommit": "80de3be510c44e4dd81b8a8ed640cfcdbec06212",
   "pages": {
     "abstractions-and-latents": {
       "versions": [
@@ -8181,6 +8181,12 @@
           "pipeline": "8a48a01e52cc583d796dbe31b247b05a99229a5a",
           "commits": [
             {
+              "sha": "80de3be510c44e4dd81b8a8ed640cfcdbec06212",
+              "date": "2026-11-27T17:53:50Z",
+              "subject": "Merge pull request #212 from iliad-team/b4-training-dynamics-kunin-guest-lecture",
+              "author": "Leon Lang"
+            },
+            {
               "sha": "fdb9d8074d15ee804bf1bbece304fb9126ae9a87",
               "date": "2026-11-27T17:52:29Z",
               "subject": "Add in Daniel Kunin's materials",
@@ -8665,6 +8671,23 @@
               "date": "2026-07-14T17:11:03+01:00",
               "subject": "Port B.4 Training Dynamics worksheet into tex/training-dynamics/",
               "author": "David Quarel"
+            }
+          ]
+        }
+      ]
+    },
+    "verification": {
+      "versions": [
+        {
+          "tree": "0f61a291a488936a3b0b11bbcd9a0028db3e0d95",
+          "status": "ok",
+          "pipeline": "80de3be510c44e4dd81b8a8ed640cfcdbec06212",
+          "commits": [
+            {
+              "sha": "a44afab48c73c1a9080a3b1a33137d600b7580d3",
+              "date": "2026-12-07T21:21:57+01:00",
+              "subject": "[E.4] Add Zero-Knowledge Proofs for Compute Verification",
+              "author": "Leonard Bereska"
             }
           ]
         }
