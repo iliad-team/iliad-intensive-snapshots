@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:59:56.579Z",
+  "generatedAt": "2026-12-27T18:41:00.509Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -7054,6 +7054,812 @@
     },
     "qft": {
       "versions": [
+        {
+          "tree": "a0f54c1bae6364e6bfc1ce1736a9e25252d92e18",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bb6968238066ab65e208584b2590ed1693702cca",
+              "date": "2026-12-27T18:03:12Z",
+              "subject": "[B.6] The arrow of the residual now points from $Y$ to $X\\theta_*$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f9cac6742f2f0b316a9d8728d18402634dc48ede",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b27b5a0ab0f824eb1480c019113a5b1be12c79f6",
+              "date": "2026-12-27T18:03:12Z",
+              "subject": "[B.6] Fourier modes are eigenvectors on periodic uniform grids",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a9b4f0551291ba6b39eac4d066c301950ef5ca8b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e67a79a4e781ddb4b6a31cbfe5d5aad71b6ef59e",
+              "date": "2026-12-27T18:03:12Z",
+              "subject": "[B.6] The average over initializations gives the Gaussian process for $\\lambda\\to0$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8ac64896e7089a5a93a64359337cad43b29c596d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "6a6c195e3bba4cac0cb4ae496b647d3534eec6ad",
+              "date": "2026-12-27T18:03:12Z",
+              "subject": "[B.6] Infinitely many interpolants also need full row rank of $\\Psi$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e29c4776ae953cc29265738a598429824c37ae84",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f9a2e66d9a18e1d37226f650d0cb241751f7d4eb",
+              "date": "2026-12-27T18:03:12Z",
+              "subject": "[B.6] Weighted least squares: the projection is $X\\theta_*^g$, and fits differ in general",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bd2e26bbe08d7eac52861cd20318fe2e40700283",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f10f64023b53f9846bf2b90d35c122936dfacb84",
+              "date": "2026-12-27T18:03:12Z",
+              "subject": "[B.6] Third panel: the Gaussian bumps are added to the mean label",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1c53a1bc209327414231664253b71d2efc3949cf",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4eeed527b5cdb2220c5486fd40484d6ff55dda06",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] At $Q=1$ the orthant is the complement of the double wedge",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "aeb8d5209fee1291907806e04a3ae2cb027cf534",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "05a4d636f2cdecef76e49b49472810348089a002",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The slice entropy is the case $Q=1$, not the $Q\\to0$ derivative",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "37474c6c68f831610309f3ce14320ea1d7c4a8c3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "acd6f967b76d391b81d3e40f165e25285b8c6651",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The limit $Q\\to0$ of $\\frac1Q\\log\\int(\\cdots)^Q$ is an average of $\\log(\\cdots)$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a5cab9542e41c080897b618524ee09e2b7d07766",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0616682cd2093d3a7782f4e053eb40d341d94717",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The site sum has a prefactor $e^{-Q\\hat q/2}$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "aa49b3a3c8b03ed013531d9d148887d87b89b6a2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ce93d291ff38cc793893c8666e11d94920595574",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The replica-symmetric orthant probability needs a factor $H$ for the teacher",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ff6e774e20137638269ff431951cc7bca3d58464",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5b4fc40afeddc3343bf669b1738c6663d35aa276",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The data exponent $(b-1)/a$ holds at a fixed noise level",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "23a64072f5061c1676f45432bb572c9c74747986",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1397562939f90babe7213cb35a3895ab0dfb7962",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] Scaling laws with feature learning have been derived for a two-layer linear network",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8bdaf8a658a62d6b6ae2e9205c07a3e359c3abe7",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9887e88825f3af647d8f011915923d6fe6015211",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The word frequencies in the Zipf plot come from a synthetic corpus",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d543582203e5e779bb4d690ac3cc779baf67e90f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3a7fcdba4b420cba823478afca6e78232078e395",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The NTK is a sum of $L+1$ terms, not $L$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "6bac4b838a5debc1c4572877b428a51ffdac769a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "882d3d5e0cd0f69c28cf1ae6484433731b3d9cab",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The random kernel of layer $\\ell+1$ needs the index $\\ell+1$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b644adc74559899bbb5c153e82d9db4523858346",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a9ef5e956fe720600c73a74f2b5123751c8876df",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] Chinchilla's fit gives $C^{0.45}$ and $C^{0.55}$, so only roughly $C^{0.5}$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "eb1c5239429a7d62cfc2cb11eb01283d166e919b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5054fd20fd63101f08bd14435cf54498b9959bed",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The steeper slope also comes from having only 48 tasks",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "558a618c0ee11720e74d942a04ddf22b26c07ae0",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "165696ced9e77b52b0ae5fac3cf83e4a85a96e2d",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The spectral scaling law needs $b<2a+1$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "849401ca5e55cfdf1342f2214aac5aa5e5de41e9",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f7c718c403003c0f6984e89f48cfc03f86971dc2",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] For a GPT-type model $d$ and $4/\\alpha_P$ were measured and differ",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "acaffcec0adb5123a1025d403931ab445689c05d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9cd2b378581fdc02e69bcce4e429169471660400",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] Kaplan et al. trained for about six epochs, not less than one",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "17094740dc31eb7a84adf3aeed567fe2018750ac",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "aa97a249b542e3fdd179f2e900ad20e85a1b2de6",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] Beyond the latent dimension the loss drops; it doesn't plateau",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0a4ce2c6fca609df95f64fc00ab5b46c5736e284",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "44a6793cb0df95949b3ac80837c8b555b8c890e7",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] Overoptimization: the logarithm belongs to RL, the linear term to best-of-$n$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d138fea9cab510e8f13a4131a5742a51c560a537",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "02c12e36a5887b42e4d23d465de5b743eb735063",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The fixed points are described for $B=0$ first",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "85434b1e15291a5c55c59e9d72657da62c00ba2e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "35ef0d2e2e768d6d4d3e85250dfa4f1b5d4a7619",
+              "date": "2026-12-27T18:03:11Z",
+              "subject": "[B.6] The number of parameters is $P$ in the formulas for $Z_{dyn}$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "af42e466516b19e35653295d7573244c054d6cfe",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1b91f8f26ecb98a29594e1b23f40c171b4b4b33e",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The average over the noise is missing in two formulas",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bd3b4d181b369e5e1de34a91273d5adb7abe5d2b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c5b30b8aa65d4019319f95df9f03bc619a090d3a",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] Why the interaction is pairwise: $f_\\rho$ is linear in $\\rho$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8349e04f706f55638060195fc1049fb9f8e58c2c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "07264c0700cf1ae3769dc3a7a49ba33fb24ef89f",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The paper's phase diagrams tune $n$, $N$ and the noise",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ea085f4171d6eaba75a20f9065f212bfb718fd0a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5cc9c4649aca401dd4e18f52d4be2bfe221247ac",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] CIFAR: the large margins are for convolutional networks (Chizat et al.)",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "24637f75172998ef9b4f8515ba520ecb598c566e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bacc0812df6613eb0f2c771afeb4ab24249208ac",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] Global convergence also needs a condition on the initialization",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "df41ee0b41568a2915c56964c5b8dcfa8cc464ba",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bdb515db7e7c326aedf3a8654eaf242441fd7a09",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The Gibbs measure needs weight decay and the energy $N\\mathcal L$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "59d919b438455fd014a58eda676a6c1cdfdcf7df",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b9fe801614bf824c97e721c2ceb4912cc0fe63f2",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] Fluctuation-dissipation theorem: no minus sign with the derivative in $t'$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "55bafd796711ce991227ecfb73218ebe3592fc96",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bced41fc10b90ea2bd436b5c0809a9ed80fc03f8",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The response function gets a minus sign",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "6fbb0490b9b79dc2bd09764db415322d3530b20c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "968dd6e545118753cf15be3e77a614ea4bc93be6",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] Many Qwen models lie outside $L/N\\approx0.005$ to $0.01$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "cba7b7781e2d80646ca8e55762897755ac6b4573",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "02d12a741f82ea04bdb98cf56346761c052f6be6",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] $S[f]$ is the Legendre transform of $\\log Z[J]$ only at tree level",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9259adb624f371f5135dcd1bf92a68009dd940c8",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e7cb96a5b1b397a669103d56310dbca44906fe97",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] Figure 5: formula at the colour bar, a stray 'Fig. 2', unexplained dots",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a5537ecc2dc66b08c9ca130cc95f6df6e246e297",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2414f514917f539544005978981708f847315775",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The kernel drift is $O(\\frac1N)$, not the norm of the Hessian",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b69da2c4f132115f8adb2bf2a0064fa012061739",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0a34a6cec00092e7c80288aab63e308a788ee3f5",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] For vectors the mean value theorem gives an inequality",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7950f10c84830e83029ed3e23bed8051d104c391",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "333fe5207fe10a278a1f34e862d7420938b5b530",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The second index of the Fisher metric is $\\nu$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "81a0eb92027ca8eb746f913e3a7a3295c62c516f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8647fe743a9dcdcdd2a2f19723f0bcc6810d6074",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The induced inverse-metric depends on $x$, not only on $f(x)$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "32bac8af4fa561cdd6ea696bdbc6ace29b3effde",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "87e29111f510aa0e94bd639f4521ae9b507002d8",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] 'Edge of chaos' was used for recurrent neural networks before 2016",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "47e9d749522f7c6674c2272038073369e8871425",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7190edf047fb530cea86e893a1e6cca15ea7240b",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] Figure 5 shows standard deviations; in the text $\\sigma_w$ and $\\sigma_b$ are variances",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4280777050070fe4e4bfd44b1da39c91c9964234",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "64b0b571f038f353bc94756adae7f05f1af43d8b",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The critical depth needs an absolute value",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "fc483de5916cb49d833cfe3ed33fbdebcf6d348a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d0d4dca27ea5ea122768c3b359309e073f7f89d7",
+              "date": "2026-12-27T18:03:10Z",
+              "subject": "[B.6] The variance that blows up is that of $|f(x)|^2$, not of $|f(x)|$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ff45db626adad770dd678df490af932ca095e692",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d423b742dda8f0df22b0a1d08b75af5990c03124",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The total correction is $O(\\frac1N)$, and a bracket is missing",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e44efd5cac0be3dc2f4e0ec1c75ec6b8e5ce0067",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1bbf872d45a3ead3b3a57847a17b1fe4cab9850d",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] In this example the output layer has width $N$ too",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8452a0dbd9fd5b15ee41f86fe8c0a448742c36df",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2aff26548fbd1f26b2447784ebbc5b9a56ca8e9e",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] $Z[J]$ needs the factor $Z[0]$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "11cec1b20c63f2059c18957a7b8dccd0d1649f94",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "510a1870b1ce3aef418a72201895f8014a6d51fb",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The cubic and quartic terms of $S[f]$ need $\\frac{1}{3!}$ and $\\frac{1}{4!}$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0bc2ed83fe6167e8f6a777800337081a3bbfb7d8",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8a2f0951790c8edb35c52dd7557668c48f8afe91",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The two cross terms of the covariance differ for $x\\neq x'$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "507c2c5d705ccfa633fef1068223777c9d6e3728",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e3819f97663de75ebf972866d83d000b91f2b03d",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The fourth cumulant of the deep linear network needs a factor 3",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e2f806a67fa6df30caf9a686b90871ce4b69cf63",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9f0b8d661b004b99b1f80271ff284c49a2e0e49e",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The link to Tong's quantum field theory notes leads to the notes",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "25e267ba415f900b96acd6bce1c60b260434b254",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0d07b5449f96314fa1acec3e8271a14ac4f2abb5",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] Two competing minima exist for $0<\\alpha\\lesssim1.73$, not for large $\\alpha$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e5e6d14f9898a940f7521baeb73de99e5a6064eb",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b899165f4e108e3ffd53bf9cc7205505598cadb0",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The teacher is a local minimum for every $\\alpha>0$, not always",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a3cb5a8f6118f8a7d97a6e2334a6ab8c882f980f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "adebc62aa2ec84fe967363bc35d4ff6112deee9c",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The energy cumulants need an energy that doesn't depend on $\\beta$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8353b7f4acc4a3745d3eb522b914d5c273b206ad",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8bae18a990a1ee2732a6631778c983af1fcc58a3",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] With hard constraints the posterior is the restricted prior",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "61698bbd1cff823ca473ae9e3b5ba6eedad8cc01",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "879e0fef639722d833d4449a75f6cd2e3394b171",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The next-token loss is minus the log-probability of the corpus",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f6bb78e83ee950c0814158df2e66a14eccb11dfc",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "37607915ecfcb291e207214eca297e8800eb0206",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The threshold 4 is the dimension, not the number of neighbours",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3d8f23a989a414a2ae08cd11d89d01dd6612ac2b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "52203e0187780a591f08ef48f195c546517cb132",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The Ising energy counts each edge once, without $\\frac12$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "74f31493a798ae5ff21bdaf7661fbf7caab3d092",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5e43a1dcb6bb38c3459c09e3a5d7ab7cf3805a9e",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] Minus sign in $\\mathbb E(m)=-\\frac{1}{N\\beta}\\frac{\\partial F}{\\partial B}$ and in the susceptibility",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ca8c25347e2fb97f02f904675de801f049fa4f39",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8e93e30f3f8520795845686fa5edb35a07fcda2c",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] The Langevin noise needs the factor $\\sqrt{2T}$, not $\\sqrt T$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "dfd19b4e4fee72ed0b2ef0aaff87fa70d073577a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "144937eb61f46ef3b516099909970afaac6b7a1e",
+              "date": "2026-12-27T18:03:09Z",
+              "subject": "[B.6] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "84244bb6789389938f44790faacd960f02188140",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c7ff27f4092e3018469831e8042db083d51a60e6",
+              "date": "2026-12-27T18:03:08Z",
+              "subject": "[B.6] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "5b4db1686ace8107f4270682c1dd5a84da0ece61",
           "status": "ok",
