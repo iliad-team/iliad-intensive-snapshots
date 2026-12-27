@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T20:28:43.167Z",
-  "pipelineCommit": "80de3be510c44e4dd81b8a8ed640cfcdbec06212",
+  "generatedAt": "2026-12-27T10:20:59.528Z",
+  "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
       "versions": [
@@ -6759,6 +6759,19 @@
     "singular-learning-theory": {
       "versions": [
         {
+          "tree": "324297935b7d8a41ec2845ffc19e1527ee3a5146",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2f8caa6a5c51bc169a15b79c0fcf3795b2803fa5",
+              "date": "2026-12-27T10:17:14Z",
+              "subject": "[B.3] SLT Theorem 3.4: the Aoyagi-Watanabe formula is the smallest LLC over the minima",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
           "tree": "4a9afb33a80c8aca38050b3cf55e6361b78f52ce",
           "status": "ok",
           "pipeline": "fa1d3e4148c2db4bcd3dc3a0635e0aac03ba948c",
@@ -8683,6 +8696,12 @@
           "status": "ok",
           "pipeline": "80de3be510c44e4dd81b8a8ed640cfcdbec06212",
           "commits": [
+            {
+              "sha": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+              "date": "2026-12-07T21:35:16+01:00",
+              "subject": "Merge pull request #213 from iliad-team/port-e.4-claude",
+              "author": "Leonard Bereska"
+            },
             {
               "sha": "a44afab48c73c1a9080a3b1a33137d600b7580d3",
               "date": "2026-12-07T21:21:57+01:00",
