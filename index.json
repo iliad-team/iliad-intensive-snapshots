@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:18:45.725Z",
+  "generatedAt": "2026-12-27T21:34:10.868Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -2692,6 +2692,58 @@
     },
     "condensation": {
       "versions": [
+        {
+          "tree": "6220fe2fb726e353abf6ceb5be0552aea61ac34f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "031cbfb9dafc232ca036caf403f6c5bb09d03a5c",
+              "date": "2026-12-27T21:30:40Z",
+              "subject": "[C.4] Dead weight \"some of the time\", not \"most of the time\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "35f18d9b4b405596767585497a848a7b97e5ea16",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7dcd57c9020a93ecabd00966c734bb053e6ed7dd",
+              "date": "2026-12-27T21:30:40Z",
+              "subject": "[C.4] The score gap splits into two kinds of defect",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "56ed54a77b4760d2cc698118dce5abf8381814f4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "cd4bcbad9ac7193b96a9c27d9387d97a03c6b977",
+              "date": "2026-12-27T21:30:40Z",
+              "subject": "[C.4] Almost-perfect condensation is defined in Eisenstat's 2026 post, not the 2025 paper",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "74132259ad87ac4f742e9bab95a7c9c53f8def5d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "936d97a800c206af11fb50e603db5058a5a77311",
+              "date": "2026-12-27T21:30:40Z",
+              "subject": "[C.4] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "a872829ac3d723e2de5be78c1fd7bfcc0d797787",
           "status": "ok",
