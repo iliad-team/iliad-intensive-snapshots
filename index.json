@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:45:19.710Z",
+  "generatedAt": "2026-12-27T21:18:45.725Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -2224,6 +2224,97 @@
     },
     "computational-mechanics": {
       "versions": [
+        {
+          "tree": "32500c2e1e06d70902a5a5ed6620db7ac6c5d4cd",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7c68723cc2fcb2536eed0c5beccf03e9a8778a7d",
+              "date": "2026-12-27T21:13:14Z",
+              "subject": "[C.3] GHMMs give a sufficient condition for minimal beliefs, not a characterisation",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "308327a72bcd79c6578cb95071e11fdacc863f55",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "247d124ddcfc92223175feeaeb1068ad666acc9f",
+              "date": "2026-12-27T21:13:14Z",
+              "subject": "[C.3] The $1$-edges reset to $\\eta^{(1)}$, not to an undefined $\\eta_0$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8b21daa867ec9204c247a4de06ba9efa9bb8ae80",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "98f62e32f9a96838cdc39edbc1596bfae2cbbd15",
+              "date": "2026-12-27T21:13:14Z",
+              "subject": "[C.3] Minimal sufficient statistics are the coarsest sufficient partition",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e97c947284302174b828d3be58fee412426b8073",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2792b58896298910c7f1785150729381e747b7e2",
+              "date": "2026-12-27T21:13:13Z",
+              "subject": "[C.3] The minimal HMM needs infinitely many states, not exponentially many more",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e9e74b3bedd78c1385c459b1db02b6888f8e1024",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4e98c46eb428f5b3b0fb01b2fd98054f42e839ee",
+              "date": "2026-12-27T21:13:13Z",
+              "subject": "[C.3] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3344721843c0f6513f297a6dcaaaea96535d58fd",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "60da82f615c073195b97648fa90a79a190f12034",
+              "date": "2026-12-27T21:13:13Z",
+              "subject": "[C.3] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bf590730940f613de2c357da34155e3272c64d01",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4b2182b4d10898189193c5ebc351b581188a2ac4",
+              "date": "2026-12-27T21:00:56Z",
+              "subject": "C.3: port the version of 24 November from the author's repository",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "4e11720976e3dcb04a62c2db31576fb6c7ddbaf2",
           "status": "ok",
