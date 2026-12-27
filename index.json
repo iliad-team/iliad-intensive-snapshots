@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:29:43.809Z",
+  "generatedAt": "2026-12-27T17:59:56.579Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -189,6 +189,19 @@
     },
     "ai-alignment-intro": {
       "versions": [
+        {
+          "tree": "2eae71170765ff43bd860be184df70d1a9436f68",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "456806901644d3148b2d338cd4c582057d8c56b8",
+              "date": "2026-12-27T17:56:06Z",
+              "subject": "[A.1] Missing word \"how\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "98d1e3a1213b7214b7e9a009255eeca215cb7e98",
           "status": "ok",
@@ -1390,6 +1403,19 @@
     "alignment-in-practice": {
       "versions": [
         {
+          "tree": "558f52b11e5b5429e0985ae73d4cd68f1d27dd24",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9aa541f3b9db1089519473c580e0280248eb5168",
+              "date": "2026-12-27T17:56:38Z",
+              "subject": "[A.2] 3 more corrections",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
           "tree": "054bba795f0b6e31a004a5c34c656f69f5f17444",
           "status": "ok",
           "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
@@ -1908,6 +1934,19 @@
     },
     "alignment-in-practice-ii": {
       "versions": [
+        {
+          "tree": "2ea5409452cd1efe63945dc1ef68773fc1819b58",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "99fe446d51814b6819a4b40c36349692dff74b5a",
+              "date": "2026-12-27T17:56:07Z",
+              "subject": "[A.3] 3 more corrections",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "d4c298adafe2f046e8ae50e90f5dd22b23885120",
           "status": "ok",
@@ -7837,6 +7876,19 @@
     },
     "singular-learning-theory": {
       "versions": [
+        {
+          "tree": "f38d008e51a71350665aa19464dc4eca8e88c645",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c8b2fddc5e400bb306177ebd0d1597c2ac44397e",
+              "date": "2026-12-27T17:56:07Z",
+              "subject": "[B.3] \"and\" instead of \"to\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "0db6288ffaf83d087467b6c6e758f23faea33d4e",
           "status": "ok",
