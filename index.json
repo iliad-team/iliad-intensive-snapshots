@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:20:59.528Z",
+  "generatedAt": "2026-12-27T15:14:02.173Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -5905,6 +5905,71 @@
     },
     "prerequisites": {
       "versions": [
+        {
+          "tree": "ff3d7f8cea642c276b8f695d0ed72d0d7c12b97c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1c68474d6d25ee0ac6f63e800a4c64c54809cbd3",
+              "date": "2026-12-27T14:53:01Z",
+              "subject": "[0] BlueDot's lesson on the intelligence explosion has a new address",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3cf61c99e90b281b3f89aea6e9b6cd3b17b00a1b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8ed5df93a424d66b951f773846030a3f97459f8e",
+              "date": "2026-12-27T14:53:01Z",
+              "subject": "[0] Replace the dead link to Sipser's book",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d57d2cfc68dbe90813118c2793823b209e68a90c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ab96daba28423c44c0c884b55fa9d71942b82cce",
+              "date": "2026-12-27T14:53:01Z",
+              "subject": "[0] Replace the PDFDrive copy of Bostrom's book by legal links",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "fcfa6d861e3cb6e61c4453803da5c680a2863a53",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bbe823d3e3693d2faf4bef112ed644323325f291",
+              "date": "2026-12-27T14:53:01Z",
+              "subject": "[0] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "999f009f4d370ffe0f8beb20165d7e56f075ee63",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "73e096c999ae6593ee531dcb97f3a91b260f6b72",
+              "date": "2026-12-27T14:53:00Z",
+              "subject": "[0] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "b886f04df7c9c1c1bcf4e4162a1f82842c401ac7",
           "status": "ok",
