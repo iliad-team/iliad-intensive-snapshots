@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:17:21.892Z",
+  "generatedAt": "2026-12-27T15:37:14.467Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -1389,6 +1389,188 @@
     },
     "alignment-in-practice": {
       "versions": [
+        {
+          "tree": "a0b7ec24b0a76cd9ee5a74d7c1abd9c35f7928c4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "cb6bcc03c972862294e99360c6f3650a381b9c49",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] The refusal attack needs no harmful completions",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "235d81266286e57150d073ad3289a0e50116d3ee",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5326ff2b5bda5352fc869751a1524bb293557f23",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] The blackmail eval covered 16 models from several developers",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d0135bede9149b320ab62527e657f95821fe343c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "aed1853da0f5191c54047fc918e2b2d72d307b23",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] New address for \"3 Challenges and 2 Hopes\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "29d7633ef72a9bfb9f09cbca9a27a6d1ed1dabf0",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2bb0ebbc19848a2e28dce1d432c115308c130e07",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] \"Modifying LLM Beliefs\" gets its own link",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "079bc981af72528e252aa1e3fd802c479f313271",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d34bd0f0313bb55c7f06a66352b20686bdb41940",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] The Latent Adversarial Training link opens an earlier paper",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9e247875cd62e725a12866c66d6f05d8f720dd33",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "fc04df97f94971db755888fb1f4171769bf196ec",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] The \"Many-Shot Jailbreaking\" link opens another paper",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "65ca0340b6149919ea8fa3d7151592f3f7ff7601",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "85bb9b2daba71e4e6d3ce4d00611742dc84a1023",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] The classifiers with few false refusals are a later version",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "cd0b51b0f30aadca05b3c04246b6c9f1ebcf8c25",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "93bbd16f9baef1f67261491bfff11f7c7f3446ca",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] RLHF doesn't use the gradient of the reward model",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "24089a6d065c18f265b5221c75396490c0820874",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "389e48f374c27697b26f20ee1e2c59ab117bb6ff",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] Abstractive red-teaming looks for categories of ordinary user queries",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "07ab90324fc05eb269225ca3fd0073b96aac18ac",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3b2d12982fabdf42f4dd018277d5751c1fb5850a",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] What the misuse report says, and that it isn't the first",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3dcf38e0a16a5f259890b5cee01df6ab39cd00ba",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c30225db8a0521822d2fcfbfdc4623163cbe1960",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] The 1.8 million attacks came from a public competition",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9dc5fe5b4953aee176e2355ff808521dc4d6b49a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "73ef3988dd2f5f9f6509d7c8566497caac9eba3c",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] Best-of-N works because refusal is never certain",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "86eafa03836980c18983717bafc49f83511bfb8b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "cc2ae60fcfecf6d3f2e3f3f0e640c23541585fa4",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a16cade44970aef4bbc381b6535f6a6de90c21c0",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "956bb5e5b38db8487e7c0d84976cc21fa50a743f",
+              "date": "2026-12-27T15:35:00Z",
+              "subject": "[A.2] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "8f4e01cf9d50f74176e59e89895f5b14415e3070",
           "status": "ok",
