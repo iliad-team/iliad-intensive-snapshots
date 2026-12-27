@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:15:54.123Z",
+  "generatedAt": "2026-12-27T22:34:35.635Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -724,6 +724,214 @@
     },
     "aixi": {
       "versions": [
+        {
+          "tree": "cee81191f00a6c531b4157d4aac8a115c7b6efe4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f4816d4d710eac11967b8997412749c67567c700",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] Countable subadditivity, not additivity",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "353deeb29adc1c03117dcab25253d4843b06f85e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "07002c2a31790cbd950723fedc29a6c597d89b84",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] The prior weights sum to at most 1, as on the sheet",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4f33abab1e9417599638249fb7945a0df9b015e2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7135f962666dcb6d7ffe71c95151b23ba72aa418",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] Footnote: AIXI's semimeasures aren't environments in the sheet's sense",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4dfa0e89b528b9d1bd70d3ad9af00a425814ce5e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ca4b57aca707e92335d979220229d84c0643eca7",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] The limit that defines the expectation needs a bounded sequence",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f07f49bae795b366a8d97d3e0f8036a55a8bde00",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "32fa3bba21af6883baefae7f71456b1451795a1c",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] \"Can't be fooled\" needs an optimal value that stays above some $\\varepsilon$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "fd2d3a7834c082639b4ee0345832ea9660eeb010",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f37abd7ed33ac3e8a415e86de37746f3c6f9e4e3",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] The complement of $\\{P\\ge Q\\}$ is $\\{Q>P\\}$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b8eba17e77245e1c3b7d335ebc68a9e2b4b7a7af",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b44edf376d357765760cb7121bcb2685983bd890",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] The chain rule for segments conditions on the whole history",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4bf4756cf487f3d32b9a405c18fc40ed3824e370",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0f9f152e6a200eaeb652eb390f3baf75edfc26ea",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] The values in the coin example need the factor $1-\\gamma$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "50fe27b97f1ff8d81f4be56cb0f878bcdee0a1fb",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "099d6bb1a1f199cd1a971e26eeedad94af67d656",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] Last exponent of the discounted return: $m-t-1$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "fd53742b60bfd580c0533e6d637bbf821f8c33ea",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0c3e9a5a002858ecddd200a1c04e746a277c0e66",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] AIXI fails the theorem's condition; that its class is infinite isn't the reason",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "2363b30ea5add5985c2c0a5e0ac11bcc056182b7",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bd676f9392b487484c7bc0513ff83ad9e2e52ecb",
+              "date": "2026-12-27T22:28:33Z",
+              "subject": "[D.3] On-policy convergence is about evaluating a policy, not about planning or acting",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "071aa5f88b46048d12d676719d2c158ea444bc77",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "27c483144f87a9c22342b240896a113f5fd6dcd9",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] AIXI itself isn't guaranteed to learn to act optimally",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c283dbfa9b7e20178643e6be7ea9ca7d4212450b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "dabe2af3edcb74a8e1ae7618cd22c5b889583760",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The change of measure is an inequality, not an identity",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f1d332c7a7b63b26d5e51f023f317bfc9b0b3672",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d4837b0e68e7fb7ab10514b1b3a6e5bdc0643c1b",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The likelihood ratio is a supermartingale, not always a martingale",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "5c216210027e629401c1e87d95ca6844a7f4dd6e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ded35b627bd4026de3cabb17a5e5a450e081eeab",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f2e72d7f219019c1522c0b11d37de9a3e2bb2024",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "596c8a4f87703290c5a44e7c937113c20799e1c3",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "5aafa88b09ddbfd623f5d742b5bd2676678ede7d",
           "status": "ok",
@@ -10831,6 +11039,201 @@
     },
     "solomonoff-induction": {
       "versions": [
+        {
+          "tree": "d94e83ee5a8d1c9849f60f348120d0f37fd4c7e7",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "144368df054c18d3f4e0aaab462b3ab9154e26f5",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The mixture learns to predict sequences that a hypothesis generates",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4b607a8d12d074aa16a6b0f88a4a34b0626355f4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3115d643a35d05fb5d290fefb22f4e208d32f3f0",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The sum over all computable measures is defined, but not computable",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "2d03b848cd98004fd0fbf09db0d719d06c0679ac",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2e3790616dd37f6c7097b1cff4a603577493132b",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The Solomonoff weights sum to less than 1",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "083e11ed91f151a821e5c323a4685e80c770b8d5",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "77337ede6b941b7f8a855a5d2d3c2a8bee53b5be",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The two minimizers can agree at finite $n$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4016b32d7086cf5f21275632cdf1aa274583c204",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "03b59c745c2888d34e1b33bb44b09cf66da39fa5",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The per-step KLs are constant in the i.i.d. case",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e8c369ee948242f3cc5850756df22771df64e2c3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1fea878307d4cd909f4eccab33ef52cf5cee8aa3",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] $S^\\mu_\\infty$ can diverge, but it doesn't have to",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "962f537218d7582a069c079c764f1efa54fccf31",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "97fc474ece927c8931bb0842634c27e675855f53",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The squared identity needs a history with $\\xi(x_{<t})>0$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4569fa2ceeb02b6569b578708e1dfedaf440a176",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "54db1b3a5e4a1623d04ae852ed0a4a4d13821a59",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The KL identity also covers predictors with zeros",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0d7413e8e57763c73d6c66b1051a2288a3a8e8a3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "97469596951b9f3471591defc9272736686131e7",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] $\\xi$ is the unique optimum only where the loss depends on it",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "982ad2e6cdc15f7da1a6fc25171f160584e20f5e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d5e00fe0e11b339ed5231626b56d5e166f12e770",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] Priors of different universal machines agree up to a constant factor",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9975ffb5deade5a18e916dcb790264f1505f71d9",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "937a8554113290086143e8d4cd71c66052e99014",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] Hutter (2001): the predictor is near-optimal, not \"the bound is tight\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "31ee936343c93b4224d71e34fce331bafbeead34",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "36c80e0cb8b6b790006739cd15b9f816d58655d1",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] The cumulative bound holds for $\\xi$, not for every predictor $P$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "85fe340b4447aa6bb04580ebd75cbe429af5aebe",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2a4625070935a6ce58443600e639a3a2c52552ed",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] AIXI isn't guaranteed to learn to act optimally",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c92e456e747f2a78e2e41eb6866ffd9be44ab976",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ded35b627bd4026de3cabb17a5e5a450e081eeab",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c4aa06c2177f29b8b7dc8b3e23853e47202b05c2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "596c8a4f87703290c5a44e7c937113c20799e1c3",
+              "date": "2026-12-27T22:28:32Z",
+              "subject": "[D.3] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "41605f10b3b68e5c1f0d7b1a8a26b39ad8d55483",
           "status": "ok",
