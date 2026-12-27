@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:18:13.783Z",
+  "generatedAt": "2026-12-27T23:32:28.556Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -8022,6 +8022,110 @@
     },
     "power-seeking": {
       "versions": [
+        {
+          "tree": "476cbd687f81d44e47fa947ef17d2e289d1e6528",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e6946258f02dc9645e204b64e8a68ab86ecff521",
+              "date": "2026-12-27T23:29:13Z",
+              "subject": "[D.6] Good Judgment, not Carlsmith, convened the superforecasters",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "2f7751fd43b04fccb61e4d9bf88ed51744b467d4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "34949805259e79fd238e76e39f2f428f76193cc1",
+              "date": "2026-12-27T23:29:13Z",
+              "subject": "[D.6] \"Strictly more\": optimal at both rewards, and a positive score function",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a8ae417c756ec3f5143a7a0228260f5a8e040681",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1b79c5b691427f99e2552b64e824ac8b26961d9a",
+              "date": "2026-12-27T23:29:13Z",
+              "subject": "[D.6] The off-switch result also needs a sufficiently rational human",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4be873b772f9100c5a5a675743131d6cf20a80d8",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4b638e15d8443bcb38d3904d40979f1ae2e34c29",
+              "date": "2026-12-27T23:29:13Z",
+              "subject": "[D.6] The 2023 paper builds on the 2022 paper, not the reverse",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "08c4af6522f10c9f13173fd8e5e850efea24ac06",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1dc8f39bfc4f8624a69b8ab3e32986104cdd1746",
+              "date": "2026-12-27T23:29:13Z",
+              "subject": "[D.6] The linked paper reports 95% for o3, not 79/100",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1805908d1c0a41066794b707c823f13e91811784",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "709214c61eebe68154664215b9d4825d9c7796f7",
+              "date": "2026-12-27T23:29:13Z",
+              "subject": "[D.6] The quotation \"a mere 1%\" isn't in the essay",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bee6025ef8b988a059832d784b017e4eda9dc7c6",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9af28cf9c8f2c48b91e9960191ca36b6c24e4042",
+              "date": "2026-12-27T23:29:13Z",
+              "subject": "[D.6] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "37b8d37b6f5c29c09153ab9c0f56e0a43d7b1d42",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "831da0dd16ffea96a90ecfca1b59726a08596567",
+              "date": "2026-12-27T23:29:13Z",
+              "subject": "[D.6] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "b1abaa7add050ff2c6a842e8369f9f3efde938f0",
           "status": "ok",
