@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:41:00.509Z",
+  "generatedAt": "2026-12-27T19:43:25.363Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -189,6 +189,19 @@
     },
     "ai-alignment-intro": {
       "versions": [
+        {
+          "tree": "9797fbc4b3d1d7b396d063107f60930b5d3e26e5",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "728f25ecb1dd6faefad056fe9de0bc14e41c8c31",
+              "date": "2026-12-27T18:14:47Z",
+              "subject": "[A.1] Reward hacking is usually counted as outer misalignment",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "2eae71170765ff43bd860be184df70d1a9436f68",
           "status": "ok",
@@ -3047,6 +3060,32 @@
     "data-attribution": {
       "versions": [
         {
+          "tree": "e9d209b7f164bf64fe9fc99889d4befcea211209",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "26bcb447db4393adcbc86f62433cd1a21760e02d",
+              "date": "2026-12-27T19:40:50Z",
+              "subject": "[B.5] The dog harms the cat between the two modes, through the rotation",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e5e1e2206dacc391acd470964736a085c5d5fe8e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a7197cf18cd699c19001d89929a000e112fa6ab2",
+              "date": "2026-12-27T19:40:50Z",
+              "subject": "[B.5] For $\\phi=a^2$ the influence stays finite as $\\lambda\\to0$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
           "tree": "33352d43cf6a981640aa4f4cc62540dc3237dd6c",
           "status": "ok",
           "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
@@ -4911,6 +4950,188 @@
     },
     "intro-to-ml-engineering": {
       "versions": [
+        {
+          "tree": "18bf386c452d3141a06f748a13f742dea709a76f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "caf48c57c224cfaacb559d47cd89b65e4e939f9d",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] Rewards are numbered as on the other slides",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "17fc1a16e108a8e501a3a683009300099aa29070",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "176e360b236233e7a309b8f4b5e7469229cb003c",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] The sentence holds for the `Conv2d` layers, not the whole network",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b5cd90fea63a642a91724c0b6b1f4f53f109ab65",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d315aa450bf4614fad619c7dff977afbea4459c8",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] Some transformers share the unembedding weights with the embedding",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b5834dbe305377ef62371b90e382ca8c059a9a91",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d4013c737ef373c1959108c3de4c9fadc15774e8",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] Universal approximation needs a condition on the activation function",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "686e84e7ff56895507dd446f191a0e08805b27c7",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e6dc110e79a02d08090bc61c4fd3dccdde4407d9",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] The expectation is over pairs $(x,y)$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "22197f07536f2a06ec12349f316b4ee893a2a991",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "61824b3f51a155c267719d237b9cf31268cd81b6",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] The two forms of the gradient agree only without discounting",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e32eb015c06e935937b0fb9fe51301ed26253259",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "eb1dac7e68a4950c55bf3f5779a1bdfc5efdbb0d",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] The environment dynamics are the last term, not the middle one",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "09c8930cc5aaf44bac693288b52f0bda591581bf",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "54d7c10fd07404a6faeeceefbf2f05c7d3343d72",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] The marked output cell belongs to another position of the kernel",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "953743d8f47f7635619735c22edde8b37a6b1430",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ac1b50bc592bb2ea74109cf5f8552cf795dff754",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] Cross-entropy gives calibration only over the full data distribution",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "326c5daf9319ff23d23b172501d2bb4b48b92d93",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "61872e21255db937955431e2dc621f3de83aa74d",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] Weight sharing gives translation equivariance, not invariance",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "2f38e34d5ffdb4b6a0d099c3c236ec9ecf433ca6",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "315b501783810d1a5499846003470da2ce95c5a7",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] RLAIF is the feedback stage, not the critique and revision",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d25a453a9b7be4298b03a5fbbce2c6df7405e3be",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7280ed902d602fa834ccd7c7bcd74dee1d9b7957",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] The three links to the Claude Code exercises are dead (404)",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "51e95a2f672058a2064403af12e32f3fe63aa5bf",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3aba6602ecba03c5190bae2cc9f0c15561bbf203",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "cedfb604b6322ae10d6ec081b25d07b6a61be254",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "939cd4f24433d24697348d47255b7a0f48c4d46a",
+              "date": "2026-12-27T18:22:34Z",
+              "subject": "[C.1] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "58c65a9833b37d9e59ca01ae59f416b93b982081",
           "status": "ok",
@@ -10398,6 +10619,19 @@
     },
     "training-dynamics": {
       "versions": [
+        {
+          "tree": "9aa19cd988b61e11a0f8948dab96e3de50b76107",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e1e984f70e421cb3bc936eb898e0d992f0fd40e3",
+              "date": "2026-12-27T19:40:13Z",
+              "subject": "[B.4] In the scalar model, a large start doesn't keep the NTK constant",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "f2528d30ef001caab5a81427699f857e54eae082",
           "status": "ok",
