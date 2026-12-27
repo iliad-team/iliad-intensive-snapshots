@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:37:14.467Z",
+  "generatedAt": "2026-12-27T15:55:23.909Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -1895,6 +1895,110 @@
     },
     "alignment-in-practice-ii": {
       "versions": [
+        {
+          "tree": "d4c298adafe2f046e8ae50e90f5dd22b23885120",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d2148fbbf5b65f17f8f91ae1e7f819aee007fd17",
+              "date": "2026-12-27T15:52:58Z",
+              "subject": "[A.3] The blackmail eval covered 16 models from several developers",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c9f52e1fab1a6458905eb90f6c160d1a8ebb9427",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "81f26e3fe0587da3781dbd153ced1c62078b1f32",
+              "date": "2026-12-27T15:52:58Z",
+              "subject": "[A.3] The name \"transformer\" doesn't come from repeating the blocks",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f5289280284e6a148fbb6715f4a595b8e1ce968d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5289e0bdf9d6637322eef16be263fbac85d5c3f8",
+              "date": "2026-12-27T15:52:58Z",
+              "subject": "[A.3] The original constitution was a short list of principles",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8d45bb3b98a250ae74977ad96f63a940f1bbcb3d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d3138ce592421622b29099a1e5f40e72172914ae",
+              "date": "2026-12-27T15:52:58Z",
+              "subject": "[A.3] RLHF doesn't use the gradient of the reward model",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "61f133fabf1c876a9e281356530e1bd86f1eb0e8",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5909c9779524cefa8aa25eda00572316d7361df4",
+              "date": "2026-12-27T15:52:58Z",
+              "subject": "[A.3] \"Negative log-loss\" becomes \"negative log-likelihood\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0a5d5aed4257085b385c11aa0a75bf2a98090ac2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c911aeed14d78dc0d808a40a2c42fb7028117049",
+              "date": "2026-12-27T15:52:58Z",
+              "subject": "[A.3] The probabilities are the entries of the unembedded vector, not of $x_L^t$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "186f6bff4a74b65a8e165e2613e4dd73c192341f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "33f9b69651a3df3c6440021c64e380310c16f840",
+              "date": "2026-12-27T15:52:58Z",
+              "subject": "[A.3] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d2b0e833891431d24cf4b62178b6a885e8a16867",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a466c03aaf0a100948561145303acce7f009e63e",
+              "date": "2026-12-27T15:52:58Z",
+              "subject": "[A.3] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "33aa5cf6338317527f7edff95dd69be1feaeb650",
           "status": "ok",
