@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:43:25.363Z",
+  "generatedAt": "2026-12-27T19:52:35.809Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -4950,6 +4950,19 @@
     },
     "intro-to-ml-engineering": {
       "versions": [
+        {
+          "tree": "7d1b4aa027873b7fecc7a365453b727d3170d4a6",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0bda2b5015e02330dbdf3e25e92f1ef446fa7f86",
+              "date": "2026-12-27T19:50:14Z",
+              "subject": "[C.1] \"Tensorflow\" → \"TensorFlow\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "18bf386c452d3141a06f748a13f742dea709a76f",
           "status": "ok",
