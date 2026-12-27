@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:59:34.001Z",
+  "generatedAt": "2026-12-27T17:29:43.809Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -3007,6 +3007,448 @@
     },
     "data-attribution": {
       "versions": [
+        {
+          "tree": "33352d43cf6a981640aa4f4cc62540dc3237dd6c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "dfcb70a0bf79a9609dc3772ad922956a53122e75",
+              "date": "2026-12-27T17:23:07Z",
+              "subject": "[B.5] Opposite mode-2 coordinates need a minus sign",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3d2b17b77ac80c2bec533486770e8a52e708658c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "482d5dc1be6e72e692d396ebc52e0f3e7f511e6e",
+              "date": "2026-12-27T17:23:07Z",
+              "subject": "[B.5] The mode-strength term itself doesn't vanish after the transition",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "49bfd631fa181b03899a9aa5ec94dbd566a44820",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0dfe0ba64c892d6a42a60041e1007ec3726e10a3",
+              "date": "2026-12-27T17:23:07Z",
+              "subject": "[B.5] The entries of the rotation matrices $A$ and $B$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "475510a0dda8ba57550d208ee6a65d1a169b53aa",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "fdfd2f4a8938be9a1f3d1e8076902df37f080c4c",
+              "date": "2026-12-27T17:23:07Z",
+              "subject": "[B.5] The formula neglects the change of the input covariance",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "68cc83915109fd7543210929cdf7185e4c0c5afd",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "df82e419d7d490437340e89f13b71b818bbf2161",
+              "date": "2026-12-27T17:23:07Z",
+              "subject": "[B.5] The perturbation moves singular values and singular vectors",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "57368960012587ee6e2499ed67d4635c9dc9ded4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "00abe25258f3815f69547a39b366bd067e8ba8d8",
+              "date": "2026-12-27T17:23:07Z",
+              "subject": "[B.5] The cross-covariance is transposed: $\\sum_i y_ix_i^\\top$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bd9121199aef27dc0823d7af683a7b674cfb4230",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a9fffbf6135ee1306edc0abf45c48561dae75d4c",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The response has a plus sign",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "860bdd1d69e3046fad2cbd0f4f3261a4046946fa",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0d61a53311afd27a3520c7c53e73f1d90490d5a8",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] $\\eta$ must include the factor $1/b$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f1f19e275fbab40ebca920cc637c0d1f5eb86772",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c1883969d94480fa6932bb9dde38bb31cbfd12ab",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] Removing $z_k$ corresponds to $\\varepsilon=1$, not $1/n$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "457fc6d700065efeab968036c24dde589471685b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c9148adbb84f36f54e7c969026b8f85467caed93",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The convergence theorem needs more than reaching a local minimum",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0bf41e54353a7ab494065de7bd82bdd2f621db97",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1e34cb28f6e68628023c0dbf7942675bb3cec1cf",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] $B_t$ means both the mini-batch and a derivative",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ac4ba6124395c7101f761cd4a992216d0cb3388b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e46a31e172927cb1f992879961a060d8e00ed795",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] Reverse mode computes vector-Jacobian products, not Jacobian-vector products",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "43b93d4c6e0e5f8ddc07c5af78dc31c2fbe74391",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8e515108395264f2875cb2e74d01340b7363cae6",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The SOURCE score has the opposite sign of the classical IF",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3907098ab401b220b536e6cc54f12f572601227a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "6afe1d888351c6d9923dcec3036daf10e0d3e83a",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] TracIn isn't derived from the Jacobian products",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0ab6d20d5e4e91a26ab48fa5263b99852a849580",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "134312f507c09fda4c6ba3e968f97e74b5b4e9c3",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The Jacobian holds only for a fixed preconditioner",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "476af113775cf8d241127aa5e9802d80cdc8a31d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4abfd8a071dd93d19305fe3d42b2afb955fe3552",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] $J_{T:T}$ is used but not defined",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c65cf3094b5c849704129d96ff9f40d6a9f7af15",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "df7609c6eb11a2b23f8296ef186382d3f95937fc",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] Only the value of $r$ at the minimum is unique",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "cd0bc37ed8d6c13d3f848d54f1196025d26e3292",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2966dc63e0a294fda318fc66c714cd73f9534342",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The corrections vanish also because the loss is quadratic",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "028bbb0f851fc83440c36674a4b7d917e18b9957",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3c8797abfbdc32e67334edf22e7f4ca2d6c49288",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] Theorem 3 is about exactly the maps $w+\\varepsilon r(w)$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "619d6afcc2ff58d7ac606070ce8a7d2d671e267a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "26e1fe9ecff5884cdf3a23c36517fef60cb5dd6a",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] Downweighting moves the posterior mean by minus the BIF",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "78782a2dcc3f55b7473b6d690755f943a98c4b51",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c2d87e0b5cc72c41820301b6e56f3a0ddf566b9b",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The degenerate case needs $L_k$ constant on the minimum manifold",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "135faed2db14997da76ab0f0818d0d87c547db63",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3612583136d2ef129b673f7f4b94afda88b4058d",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The partition-function term doesn't vanish: it completes the square",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9a3912f762b8230a36a1ddc1d19dd8cf26775ed3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e611af68827f726e8c703a2f31ec13a2a9b111ba",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] State the noise variance $\\sigma^2$ and the loss that belongs to it",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "91fc99ca5335ab8478ff11fcf393169bb9860437",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1e31367f237690d281fa9cc137e7b6047e99d2f7",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The classical theory predates deep learning, not machine learning",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3a9a4c662a673094ad9e4d28ee435df94bb9c50f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "328d17b5d16167e0704a50a1031cb74955382c9c",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] A and B share only the influence on the slope",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bc0af55017c856113bc09182d403a7827a396dc6",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d95feba55571aa8179a8d9ccc4844e3b8879cda4",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The leverage of B in the figure is 0.91, not 0.83",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "978de979d551c0ec5500337ef1deeb600ad7a52d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "db9e70d08369ec6b81293c328af6c0055aa9cf73",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The influence function can diverge from the exact update",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e4aae33a0a3421db6e48ee05a573e1283206406f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d27ab82c63439b3dcff6a6f0750ad4fbff803855",
+              "date": "2026-12-27T17:23:06Z",
+              "subject": "[B.5] The Hessian has rank one only if $\\bar z\\neq0$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "37620d03b84b5a3042ccaa9baa0f3bd1b85e09af",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "903afb40220b40026d169c59035d00f55d51fd32",
+              "date": "2026-12-27T17:23:05Z",
+              "subject": "[B.5] $G$ and $H$ can differ at a critical point of $L$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "43f3b5cc4305101e16c4e016db8a5082780b7f18",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ef747723f9e300b4def740dc03167ce52c1065dd",
+              "date": "2026-12-27T17:23:05Z",
+              "subject": "[B.5] The Gauss-Newton Hessian is a sum over the data here, not a mean",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "5a6b42085460e0fb7bfe29bd625eb8ded8f88231",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ddd067b60b31df2f55ddda4cf87faa6bdbe2e872",
+              "date": "2026-12-27T17:23:05Z",
+              "subject": "[B.5] The parameter influence is minus the change caused by removing $z_i$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8d4ca56fcafcc3c1d49c56f5e3809f12fa416b71",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "40dc7aee7a3297c55e4a88b3422c6139c269e1ef",
+              "date": "2026-12-27T17:23:05Z",
+              "subject": "[B.5] The weighted training loss is a plain sum, without $\\frac1n$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "cb4e838e98a0f3b0ccd2c42e908d1f05ff8e9837",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2a6c7c9cac1a892b61cabc061a1cdbd829b3794c",
+              "date": "2026-12-27T17:23:05Z",
+              "subject": "[B.5] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c78bd05464746c5230a14f9a45f8b97ad8eb2c01",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7f72cd011a5ccaef27372e4a84a912debfd0e108",
+              "date": "2026-12-27T17:23:05Z",
+              "subject": "[B.5] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "bae4dfac13802545d8b2222b0e3edf9fef654a6c",
           "status": "ok",
