@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:20:01.250Z",
+  "generatedAt": "2026-12-27T16:42:33.864Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -7395,6 +7395,279 @@
     },
     "singular-learning-theory": {
       "versions": [
+        {
+          "tree": "0db6288ffaf83d087467b6c6e758f23faea33d4e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a506c63cba13b3c831a3dc625dd9266493956ecc",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] Increasing $|\\Delta L|$, not $\\Delta L$, decreases $n^*$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a11bdccb3e1f63b0a9c1f68a4951c90a87df2967",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0970ed62dfeac2dc1587aeba69defc14d3c33866",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] Opposite signs are necessary for a phase transition, but not sufficient",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7a8237abddaa54cf4a718e37be63d05fea390cd8",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2d8d0b9d14739dfdbecb67fb2ae9c457085da5ea",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The extra $\\frac18$ for odd $m + r$ is missing",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "415873ef331a9ec3e421bf678244d917cedf9086",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3ae5599043d53255129cdf615eb1707849fcb793",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The volume is continuous in $\\mu_0$, but not smooth",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "599a83fe1c0c4d37b993edc071f8a11b2be1fa9b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a239e8c5c1abaf849948e01402c2fdf5bbf90d58",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The Taylor remainder contains $w - w^*$, not $\\tilde w - w^*$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "01ece25ca0ecb135fcf366be970b09ee7016aa7a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a2093ffda408065b0df0174965e0ef596982f57f",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The multiplicity is called $\\mu$, not $m$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9592862c18d2f4453eb9688d317792dbc776f44a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "afe5aff19ba67b0fa1e31fd24752576295a0ecc9",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The determinant factor is proportional to $c$, not equal to it",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1e68da0c0e380dec22e61127fe46de17eb834062",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "78cc0c0ab84b532f770e6e73e1023c3ff062b1f8",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] For smaller $n$ the log posterior odds are positive, not negative",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "40c68d2e702ad4fb651f14658b830dc30f4cefec",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2c918278ac70a403a90cd38ef6e4287d9aaa65f1",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The simpler solution needs $\\lambda(w_1) < \\lambda(w_2)$, not $\\leq$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7974adb86f08d3858e518c6b233ff7a663139aa3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "faeb89d8bd348a46e70f084a26aeaca4d0b24543",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The Hölder exponent is taken on the ball $B(w^*)$, not on $\\mathcal{W}$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1f7c105d6915a31019c7a883598f0f11bb8dd4c0",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "83b4e8677047071b6b67c71137dd4ac204bdb781",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The equivalent form of the Hölder exponent is $\\epsilon^{\\alpha(x)+o(1)}$, not $O(\\epsilon^{\\alpha(x)})$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "71c8a26a030ef343e29d99c0c723388bc9362f51",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8de6aac1843eebce17e41be5084b97a31ffdf8d5",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The error term is $O(1)$, not $O(\\log_2\\log_2\\epsilon)$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4360d8e291792444867f13b2124ba245552cbfca",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "51a8e8673f2efae9edff48072d9165dbd4b189f1",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] A zero directional derivative gives $o(\\epsilon)$, not $O(\\epsilon^2)$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "919d65754416e4b7eaf48ac7da1494c07ddbf717",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f4bad2b5de6b888d5dacf678743c19bac2106380",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The converse fails for general losses, not at the true parameter",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7b403814b8f88b5dfe7786e590d6b30be3b3c955",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3f55251f7befe336ea285db98a77c606b4dff395",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] Part (c) needs a gradient that is continuous in $(x,y)$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ff29137a2410194979cce53c217ce393c6838675",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e45b8b216ddc4542a59f5026694f0e6e84b9652e",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] Lower rank allows for more degenerate directions, but doesn't guarantee them",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1191c6f922481e9b0da92d3d3f76c983d90c0590",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a5f9d0d4df9943a5a207e0572fa792107acc385e",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] Additional directions need both $A$ and $B$ to drop rank",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "af2e08503f441b1184da1a4b3e4458f138215078",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f0149230ce520216ff7b95de571df589c198c6e2",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] Many, not all, degenerate directions come from curves of equivalent parameters",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "40dd8d86444304c4fe7947b793aaa95f3273bc1d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d9543796b8a51112ab5c2a0e39e97a449bc88617",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] The function $\\ell$ is measurable, not integrable",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "68014e657976ee11ecd18264ce0d8d24f7c92b47",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a2a8195f5992433b061f6da410bd292e14726a6c",
+              "date": "2026-12-27T16:35:07Z",
+              "subject": "[B.3] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9c79421bf06e9d76f58692d0ea1f418e43490aad",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1612fc4245ab5d35669b35ece59080bdce7b880e",
+              "date": "2026-12-27T16:35:06Z",
+              "subject": "[B.3] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "324297935b7d8a41ec2845ffc19e1527ee3a5146",
           "status": "ok",
