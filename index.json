@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:34:10.868Z",
+  "generatedAt": "2026-12-27T21:50:55.413Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -7341,6 +7341,188 @@
     "preferences-to-rewards": {
       "versions": [
         {
+          "tree": "df1c6f8ab62bdb48f65619817e193f241455686e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "21df08fc2cbfbd285fd0dd3020b5af8e3085e29a",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] \"Never do X\" can be written as a reward; \"never do X twice\" can't",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "34d5d48509e2d7e41761d359668141f486f0e1ca",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "27eee8cab371faa48b43d2b2d4013c63b6399a42",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] The unrolled formula needs $u(\\varepsilon)=0$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4a71c076dcc45ef0ed9a5bd32445aeca48107695",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8539447e7a90ce5b2b1ca5c809f6d1c593e30d75",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] The solution now reaches the continuity axiom of the sheet",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ab6339fcabdd21466fff2cff787689b538e30467",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b94b0ec49fa2bc3c15a985bfab9a5f02d568ef19",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Part (c) needs $b\\succ w$, and independence as well as transitivity",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "485346e0872fadcb2a48c163537f84fd8994bcee",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0b235a713630156e0982cf0b76703ce0a6f0d707",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] The mixing weight is $1-\\beta$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "856e91716dd827ef7c083ed1526e246aa628b987",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5800820701201227bb1a1e4ac688b1b4617719e2",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Give a utility to outcomes that tie with $b$ or $w$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "74d81738639f720952e3fceb305a98c0d8148d8e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5a6014db802874c49ea612eb4f74c9f71914a3fd",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Lotteries have finite support, as in the source",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "95b736317bae9aae7e6c61bf344c6aa8152d9ab5",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "64d6f667c49761f24ec46e43788f075630bbe0cf",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] With $\\gamma<1$ the statement also needs trajectories of the same length",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d241cc3b8022397e6fa2698af482bc1aeea05da5",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5ea0c336abb2b5832d8ff4bdf74b68dd4f78e53e",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] vNM utility has meaningful gaps, not incommensurable ones",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9a1c9e304f7eca8e65cccbd1d0553c6f7c470cb0",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "450fb326899debd918b6a561cf3b7357ba84798a",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] No rotational part implies transitivity, but not the other way round",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8c7992968d11092be61553cbf7ec902f7f0e20e3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2ea98f527b200418c4a7d14c458b33419721b4da",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] The money pump runs around the cycle the other way",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "348cd1def93b53870cadcc9620bf5b94a2844444",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "fa80eccf4b3ccbe50293ae8e13e352aa2c760b65",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Compare with $C_\\beta$ instead of $w$ in the case $\\alpha<1$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f49b51803d3a4b0bc24c6d2219ff74bdb634b0c2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b1ddf79af54fdefe9417ebd18f01967f2ea76568",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "18b293081ee673f73d144082ae187f41c0da3169",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1611e189fadec064167bfeb81aeaacd4c675874c",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
           "tree": "1c293e85dc9f497ad0377e38f68a84f43088ef91",
           "status": "ok",
           "pipeline": "c1e5b24a037ce82de54e17b259e628394a11cda7",
@@ -8935,6 +9117,84 @@
     },
     "reinforcement-learning": {
       "versions": [
+        {
+          "tree": "e4a3f31d09eb47ab8c8e30f281c4c775a6dc6283",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "afe1943346d8d6fa72bdf3ccaaf5273fc0b02ecf",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] $R_{\\max}$ bounds the absolute value of the rewards",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "91f97b980e55879987e6773ee6ae6a512f14aa75",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4996053737ec63075f55753faff78424591d29bd",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Add the other direction: for an optimal policy equality does hold",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f140df6bcf783452b374601da439cabe094e325d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9ced20a536747488cb98c498ae92a9ab0ed4a1eb",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] The starting policy $\\pi_0$ need not be deterministic",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "be36b157e7c6f628c94abdbb1ee5772ce49555a3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8b0a98579869715656b11694a476fafa63bc7cee",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Policy iteration reaches an optimal policy; the sequence itself need not converge",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "06fc89e4f7ce80f5013f1f3f6d3dc3a0016a7328",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ccf20ec3b08b289d9368d245696e0b7a70a63475",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Constant-rate Q-learning fails to converge only if transitions are random",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ba96a740af0565b467c8952e4de7b77cb2d1a7b2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b1ddf79af54fdefe9417ebd18f01967f2ea76568",
+              "date": "2026-12-27T21:46:26Z",
+              "subject": "[D.1] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "eec026c05e43cb1902e6aab05dc463b54f7d7074",
           "status": "ok",
