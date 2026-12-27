@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:32:28.556Z",
+  "generatedAt": "2026-12-27T23:46:36.682Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -13472,6 +13472,84 @@
     },
     "world-models": {
       "versions": [
+        {
+          "tree": "5b8cdd2a19a503bce266a833b13cb632e907bf3c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9c188ec86dfdb360b38ff77dabf7bddc12f66b57",
+              "date": "2026-12-27T23:40:05Z",
+              "subject": "[D.7] \"Latest Dreamer paper\" becomes \"Dreamer 3 paper\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7b464fec9845e8832a6c5f924022c913a6307a74",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9694214c3de8f6e372b80965b171c13a13bf5692",
+              "date": "2026-12-27T23:40:05Z",
+              "subject": "[D.7] The MSP of a length-L sequence has L+1 beliefs",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b0c9d7d5001b2c1976276663c29b856644e0cb5f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "94690e0995c325a7f2982611b797ffeefa2778d0",
+              "date": "2026-12-27T23:40:05Z",
+              "subject": "[D.7] The solution plots three MSPs, as the exercise asks",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "44cb7da179c22ddcc28279334e67bd1c9091231e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "6cec3778f8c40b10ab26901cc318caddd587bca2",
+              "date": "2026-12-27T23:40:05Z",
+              "subject": "[D.7] Learning theory is on day B.2; there is no B.1",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "6e5c18ffba9d25412fba2886b6987fb45fb32d81",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7e5f32103c0ac8b087f2ed1bc342c67bcbf30b81",
+              "date": "2026-12-27T23:40:05Z",
+              "subject": "[D.7] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9de0e4fd0f5fce187a97411980840b61647dafc2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2c9d6f89f9c738ef22e8623814dd7a543c9a1c4e",
+              "date": "2026-12-27T23:40:05Z",
+              "subject": "[D.7] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "d7deed5e189ebd15d4e30356ae622df73bcea16b",
           "status": "ok",
