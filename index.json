@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:55:23.909Z",
+  "generatedAt": "2026-12-27T16:13:20.840Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -1389,6 +1389,19 @@
     },
     "alignment-in-practice": {
       "versions": [
+        {
+          "tree": "054bba795f0b6e31a004a5c34c656f69f5f17444",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f122c69a52155d71669209c5ef09112cecd9ec72",
+              "date": "2026-12-27T15:54:13Z",
+              "subject": "[A.2] 5 more corrections",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "a0b7ec24b0a76cd9ee5a74d7c1abd9c35f7928c4",
           "status": "ok",
@@ -7065,6 +7078,162 @@
     },
     "reward-learning-theory": {
       "versions": [
+        {
+          "tree": "dde770dd2276296085d5e46ca2a9166958c29dc9",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c68226088d2a053c2eae8776e67fb5469104c3e9",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] The boxed formula has no $\\rho$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "6e3eb1b8c941e5f6bdf01cf25032f84f46156947",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2eed7a0b2e07f67c1a0e1b90fcb4892e8f2e1789",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] The two-term formula needs that no third trajectory shares $\\vec o$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7917c7273db43ca13cea3155ef6969e6c7a1eff9",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "19bbff66bf0609eb81b781127a5683dd5077fa49",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] How the policies are written: the actions are deterministic, not the states",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c3f04fe6a7bf935e63fd21138b79a287b48ceccc",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9c8113e52a940ad8d83837367b78dee3509c95ba",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] The claim needs $p < 1$ and $r > 0$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7dfa1c01bce1feebf25f0082baad0f322cc51fe3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "62d6614655332adb9c5992746faab3cb9cec9e3e",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] The set is called $F$, without a superscript",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "29ff8a4a44623a9a8620452fa5efadae50f9507c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a48ec578d891c239dffe73a7fccb5e76af14cec4",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] The theorem needs $b_\\psi$ to be surjective onto $\\Pi^+$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bdd251df10a8f850945562ac606f3dddaa4caaff",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "94cfadd854042d7d46eb2b96856b28df9f9b180d",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] The entropy term belongs to $s_t$, not $s_{t+1}$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c8d0a73d42fafd4e30526be7eb895f6c729e00f4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "892f6248a134618027dad3a6b41d6ccc13a81385",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] The policy order of $M_2$, not of $M_1$, defines equivalence",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "67938124a9bbcfd90f4e9275cd843a50d4f499a7",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5b494889df355591da1767b9f7777c23dc681cdb",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] The theorem needs $\\gamma \\geq 0.5$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "cd9671e27cd32776bfe73ed0ef91845a15331e95",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bff889f2eaeb8395a4eef31d9efa137b319319cf",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] A hidden failure looks like stopping early, not like an honest failure",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "f01a449b8742c216a1e9810f26e81df0eb16f9e9",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1715020680bc1e025276c4f0ef9081a80735c227",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1e9a38fd42a06fef9789cbff048968588b9226f7",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4f37993a5ec5094004887284a3ad8c537b606848",
+              "date": "2026-12-27T16:10:32Z",
+              "subject": "[A.4] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "ab0bfe58701299fdbb3ab458e82a35dbcf83267f",
           "status": "ok",
