@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:52:35.809Z",
+  "generatedAt": "2026-12-27T20:19:55.974Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -5389,6 +5389,344 @@
     },
     "mechanistic-interpretability": {
       "versions": [
+        {
+          "tree": "09712622e8dff0631fb1e18a858de187b6fbb879",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2ddf366a088ad642ad5623215d1fb584810d6cea",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] Blackmail did increase slightly under steering",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "980a43351a34d7a73bb6b5362bea40b5f03ec835",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "65e872c0645d8b29b1fdeeb2dbe162ba736ec6ef",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] Absorption goes the other way: common into rarer features",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "41d559d9c0d681254fc5e48de8d4473bbb4ed201",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "97221c591e69e55c5b19db1f937d3a6c759eb29e",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] Add the paper behind Top-K SAEs",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4967fa84bfe1af9b3f3a3919df90928f47039d8b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "735b7b58cfa91e159f6da4c27b1873f85602ce6a",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] JumpReLU SAEs come from \"Jumping Ahead\", not from the Gated SAE paper",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d8365438dfeaf4108e45c476ced6dacc1304bf11",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c8f7a1169de3cecc661dd29fff0961affa480362",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] The number of samples needs a second term, $mk^2\\log m$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "cce317b6db04046279eb5639c59f63ebcc0f91ad",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "faf6fa0a07a887b852ab3cc8ab2cdfc8983d5be0",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] Correlated features are close to each other only as a second choice",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bf429fcc65477128bfe481c53b53bd26b8543a09",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8935e7ffc9f10ab03223623cc873333ce22481ce",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] Feature dimensionality: only $W_i$ is normalized",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7a3f800dab4abb290ad6bf21aa397066f492120e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "06ce18b3c98fb2880ab0d4e9e8ec22e946396612",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] The importances enter the loss once, not squared",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3f62f3b65f053d2fb68e7c9c83bbbacddd0c6a49",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8c1a45bfae1fb36671d7805a1cf06ef7647d075a",
+              "date": "2026-12-27T20:16:50Z",
+              "subject": "[C.2] The packed vectors must be unit vectors",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "fada19846a6847bd8e21fac17379b0f7ce539859",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d527a17eb642804b1f8e73daf3640d076ba8ade9",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The axes are two probe directions, and the classes overlap",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "396a55b39a441ddd281c81b53af44dacd06c24f4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f59f1859192e7af9610ffbf8e7a2dbc95bdf6616",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The example is French vs Spanish, not English vs Spanish",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "76ea6e9247d37ae68feccf80754a348d18f77f96",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4323418881402cb7e9ae71ca3585a39b84ce3cfa",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] Linear probe: the logistic loss instead of a linear objective",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4f6c4d987b43531fe1f154ca3280b37f5e4b63cd",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "14c547e5c8174a0caa666d4d7c031c80330a6910",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] NLAs help in two of the three settings of the auditing game",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "571f80757e08b8a8fc8a9184164df637ea3e24a2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a0bc146e4f9342d9504ec6d1014aef141f7e3afd",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The capital of Texas is Austin",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d2515fd5a5b3ea67f1b7cbd8cb1cadf092ef3be0",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4163c7e845a3d426e8a21134dcc7c241a7e5b182",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The model was never trained to write the meta-comments",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d1fea8e370d28f00cb65e71d69f4cc3ea8455c39",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e8a0bca973627eff7bf907cd2c31380eac26e83e",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] In Q-composition the first head finds the earlier copy of the token",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "5653a17e4f34ddd331e172ad92ca527b9deb3894",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a9bbccda0087a10e765f3f0074fbe52be9c89fb1",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] Attention and MLP layers together compute the sum",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "56a1254fad0046ddb45e6603258916992dd72e53",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "466992f2195f3c60420a9a0fa6d5313c84270ed6",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The reading times don't fit the lengths of the texts",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "43196eedddc5ae9c618e17dbc995b148705ec91a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1ab797cd75f5f928404039d291b67b0b4bede00b",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The gender direction on the slide isn't from word2vec",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bc13efbfd5c7bff4a01ac7715af80887f058a762",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b5e9e9fb31499fb6dc64221cde9e635d7ca5ea7e",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The detectors are called \"high-low frequency detectors\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7ec08304a8a5c7fbd74696ab2d9da19a7ea7c497",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4c0c34df90dd1dc4a634a9c5867a0ad298cd4ab9",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] At this point the slides cover crosscoders, not cross-layer transcoders",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9c639879edaa52f536e38cbdaa30b1117f4058ce",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1421ea17e14662747ce6da5535e6388eb2f730f3",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The scaled SAEs are from Claude 3 Sonnet, not Sonnet 3.5",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "640d61a55d5d731c7c1c3d387adc55b9b9f551fd",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a25b79444047c7d680d045df53761c9057313385",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The linked repository now holds only the exercises",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a85b2a7935776ba2b0a8bc94f81654cae47f04a2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "29b8231715b25376694db859f2889df84bf7752a",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] The link \"Slides\" is dead (404)",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b16168f7f625aabfdf825e2266448fcc4d2614cf",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9514f8f807c5130ea3202f09b0e0d498d4d30cd1",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9e7a6950ef9c70cbb7a7a00641d6f9c1bde480eb",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "685254e5c1399a48f64fba2d1ded971795ad52a3",
+              "date": "2026-12-27T20:16:49Z",
+              "subject": "[C.2] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "6bf7c1b0cc6f7c32aaae7be1abd6ec0d9d25efbc",
           "status": "ok",
