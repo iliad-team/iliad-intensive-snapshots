@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:34:35.635Z",
+  "generatedAt": "2026-12-27T22:55:08.948Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -21,6 +21,162 @@
     },
     "agent-foundations": {
       "versions": [
+        {
+          "tree": "de632252102b7eccedff4fc398583cb8bab2bd34",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "950fc90c7852ffa494ded7fb599e1ddcf0da25eb",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] \"For all $\\phi$\" belongs outside of $L$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "06a0495bc4d58214bc9d26c792aa46c41b40e002",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "172e2c16055a95ed9bb09777ad60cf927b1ccfd4",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] The price in information is relative to the blind baseline",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b3b6e2c874d7e3a9ada12c6feb6cfec36d83c56e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "74c71525a54398bd303bb81219834ef11bb3cb7e",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] The solution swaps the letters for the frontier and its faces",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4759b11310c9d8cd8991d2417f0420c6a0c8da46",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a50c19a16b112892db3cb3fbd6b2e31141498cfa",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] A dominated pure action may be dominated only by a mixed rule",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bf21858b3b7b88edca10d63ff4dbd0eaea292129",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b8194540b48e3f0c768e5472f8b8a7f2fb0a97d2",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] FairBot's search has no bound, so it never reaches \"else\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7ff8556f7aff0c51242a94e952f340dab97eb849",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1b030e7bb1d7e7ae4f28ac24ee40b3a45429dcdd",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] The solution uses $K$ for the contradiction without defining it",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "c7b2100431de52b188d2fc5abd57d45e9621e998",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2d1dd4281346a756538b7767a307f1d78f72fc65",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] \"Tiling\" means successors of similar design, not the reasoning strategy",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0cb0b58a004bc5b98d39224e20a5e41b1481924e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "14a15c93dad9b9e7465122edce7ad86cb35c3c1f",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] The 10% price for a digit of $\\pi$ needs a condition",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e4587b47750a5a14035aac553410ba48a72bf6fa",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c5488822f1b9ebb9f3e426381f4cfd57f99bbac5",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] The complete class theorem needs finitely many actions and environments",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "2fe0c1c4355e68e8c24583a886fc64a0ae972478",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "88a0931880384cbb932c345a27be8d903c5648b6",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] Avoiding dominated strategies gives a utility function only with complete preferences",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "22900e97b437e72e9ada680d4289e65cd0cc7ba0",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0ba538d30775c9f0b9b8ff5322810c5cf1abfdbb",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e297060ddfafa12ac4d40e50f02cae22679dfbdd",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9ee39d412cc947ad57b370663b687c8c59159f87",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "d86d1dad2dfeeb53a5e84e145de04fbb7df053ea",
           "status": "ok",
@@ -6809,6 +6965,266 @@
     },
     "optimization-thermodynamics": {
       "versions": [
+        {
+          "tree": "fe0d0449e09082cedb4096513322ead2ae3a181f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9fffd65244912dec3cbb43a70d3610965a2982ed",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] The output of a computation is compressible if its input is simple",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "58d8539dff433efafc864deb6fe7972406962134",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "63cb7be8af41e039dcce3254a8dcb2f03919a427",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Without interaction, $I(a:s)$ can fall but need not",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3f2de78b8c0d72e3804b806cc5518d6a43e9affb",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2d992bf0d80ea0b606ddc199aac9f3626acbec6b",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] The additive constants come from wrapper code alone",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "efaf0371a37c7b7637ae3c75ee1feb8fe84d0272",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "fb1c0ab6cc705982a5f646824784522d856b7ba2",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Low complexity: all particles in one location, not merely in one corner",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "de5b07d2093a058cd38b5657ee769aa9b177048d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f32c00682948f6789f241e6abd67b98555763c09",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Entropies far below $10^{-20}$ J/K have been measured",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "615221c52a8a72d5ebe1d515940489a9d9c1f377",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "794cfda9d7f64f7da7bcc6ace4c526d12ba0d94c",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Shannon entropy also separates reshuffling from randomization, for the ensemble",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "49c32667258318d05343cf6cf67cda1ff2f58947",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "08204137d8a2f7b09f7df1e711c54cfc0ac86823",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] The inequality for the joint system holds with high probability",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "297d3f4309958abf0fbd98883bfafeaeead6354e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "96bfac178f1e99236e1b5ddd9f7cfdc469ddda66",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Work from the two baths: $0.0104n$, 3.5% and 5.2%",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "df520a07ddc64fb41aa825f8e0a2bdd0880e2976",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "396b3f23dbc2f4221e84f0bf9f46a31301188aa1",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Two observed bits: 4.64 and 0.36 instead of 4.63 and 0.37",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1fcfd9cafaa0af72c59eba2f184ff74244207d9a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "6f787280afab1eb399fa38c7834c1e84a483973b",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Guessing game: the lower bound on the observed bits is $4-H(Y)$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1169e057f274c0fc10e11583b5b6576d0b3078e3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "6f614a72f5a46d68c3ffab5341b2adec409f5aa8",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] The entropy of the mixture is one bit above halfway",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "2690fdc0021ba238c30247d0169942894c175c14",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "73c3384d0ef52ed92648b928e2b1ea0b94154968",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] A second controlled-NOT undoes the first; it doesn't \"accomplish nothing\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "6247ce59f07cd577b351ed9ac6428ef2d931f69a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "40d8b909d0c116fd06f5ee3a2e7d5cf8227e30d6",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] The displayed Type 3 operation is the ideal case",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0d0c5216424e6c0e87129c058b12547e9ca81928",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "cd217d914ed2bf8576aeeccc45dc2ae97d7898c6",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Improbable states have a long codelength, not a low one",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "520f93886a655350842e809fbee9fe5dfdeeb395",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "9162d1a6ec1d2f0297f9e30c91952c9217ce555a",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] A subsystem can also lose entropy by using up correlations",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "bb838dfa45141915aa580b95d8f20bfa267311fe",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "77f99206bcf6b56067d2e7a9cf8078f20331810c",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] The arrow of time: fixed transition probabilities, not the Markov property alone",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "300dd5254eb54a1b117da195d142415c5bf548c6",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2933b7507e6e0e1fe7327d43d3fe9e0dfafc429f",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] Dennett himself calls the patterns seen from the intentional stance objective",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ff00dead3b09066d09b6f060923c41356c63fdd2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "76e7f6060054f1615d057afbde622df6130c307c",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] $(x^2-2)^2$ has two minimizers on the real line",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ae0be6745ef0ad6006a34da6a6cf64d70190297c",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "62ddabef9a5a3e51511a2f4fb41a8cc926897929",
+              "date": "2026-12-27T22:51:01Z",
+              "subject": "[D.4] The best code needs up to one bit more than the entropy",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4073268695f833e7633df7b159f7c0105b924ef9",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0ba538d30775c9f0b9b8ff5322810c5cf1abfdbb",
+              "date": "2026-12-27T22:51:00Z",
+              "subject": "[D.4] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "52d894d3ae397899017521456253e97744146e63",
           "status": "ok",
