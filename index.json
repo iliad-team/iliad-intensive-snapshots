@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:50:55.413Z",
+  "generatedAt": "2026-12-27T22:06:11.609Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -6711,6 +6711,123 @@
     },
     "policy-gradients-misgeneralization": {
       "versions": [
+        {
+          "tree": "36ee9a7b5be779ebb4bd94284e7886b14ef517bd",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4c998655754d276ee982223c42dc4b8c15b42695",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] \"Reward-maximising\" is not necessary for \"learned\"",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3df6de2f255a9b3582f34655b95183062ac4a3a3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e328e2ed249d0056e06aaced6ea83a2a7b403041",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] A policy may pursue a behaviour with higher return, but needn't",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d69d8d75120a37171b20361ee6eedc944fea7537",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "60590e0a2876f1ae9af31311f99afba5829c95cf",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] The two agents can't be told apart without shifted layouts",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "247e3ea745e9f2eaa16e8e2bb5acfe5afcb7a485",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "970b7f4971a3623cfaa20bb452a95fde6c042c96",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] Without a reward for pickups the task is harder, not very hard",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0631f100196b73e79fbfd152178b168cabab9346",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ab5751f21c40653b7ee67c62d6932be86eee9ca9",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] The return changes only by $-\\Phi(s_0)$ on infinite trajectories",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d8743f57086db6a5ef623c19304f5f8b1f02d440",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "eb7cc634c6aab7678be3cc644a0c8dcd7b8bcded",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] The reward-to-go usually, but not always, lowers the variance",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8c155d0829e8a3bcf5a767afadfcb849bd79c855",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bdbf262766a52e33958bdb7a1083fd24cd8d5e54",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] Algorithm 1: the return $G_t$ starts at $r_{t+1}$ and ends at $r_T$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "104fd8cbdea857bb5f3e94e9eb84e9f847b212aa",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "04d4edaf7b9068cbfb36bc62f7fb3283375604de",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "be4b8fbf96153a2c52c65250d443d88b8d64515a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5c64bef0b91a935da1c1ddacf6a15863dd9712cf",
+              "date": "2026-12-27T22:03:37Z",
+              "subject": "[D.2] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "ddf3535369a6d295ac2b4430b4c85b45d43bd65d",
           "status": "ok",
