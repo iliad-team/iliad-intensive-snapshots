@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:42:33.864Z",
+  "generatedAt": "2026-12-27T16:59:34.001Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -9098,6 +9098,201 @@
     },
     "training-dynamics": {
       "versions": [
+        {
+          "tree": "f2528d30ef001caab5a81427699f857e54eae082",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1411fcf16cf3bfa8ad5ba53ce9ebe66ad74e7f97",
+              "date": "2026-12-27T16:56:07Z",
+              "subject": "[B.4] Three labels in the picture of the balance leaves",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b775e851f555a03aed63972d62789f6ec1037ea7",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "97390c75f307077a6300fc565bc336eccb413792",
+              "date": "2026-12-27T16:56:07Z",
+              "subject": "[B.4] The link of 'Implicit Regularization or Implicit Conditioning?' leads to another paper",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "60f532ee461294e8cd04ada7ee3421cb4fa5db53",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "595960c66d7ef999f14ff5b15152b78743841efa",
+              "date": "2026-12-27T16:56:07Z",
+              "subject": "[B.4] 'Problem 3' is Section 5",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0f06e2ebadbb4414b07e00947767dfb83856e88b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "fd745b7059ef7ecede341fdf297349b73f0cee15",
+              "date": "2026-12-27T16:56:07Z",
+              "subject": "[B.4] The loss is $\\mathcal{L}$, not $\\mathcal{L}_N$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0530840b48d315e8f84db8535626776827dfde81",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "57e4cf6fd5b22bffccf0bb0f1eba1c75bc50fa10",
+              "date": "2026-12-27T16:56:07Z",
+              "subject": "[B.4] The initialization scale depends on the hidden width, not on $d_L$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "66ab098962561200fbb9f0993a9b1e9f17cc0258",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e099da1100bff4144e714aae1c94dd0891bb9968",
+              "date": "2026-12-27T16:56:07Z",
+              "subject": "[B.4] Missing minus sign in the drift caused by the noise",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "78e84a4a66950eea5b53e8d300c114a1083cc373",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "85fee1adc38ac922f1a965b1e0fc95658fb463d6",
+              "date": "2026-12-27T16:56:07Z",
+              "subject": "[B.4] The computed time covers a fraction $1-\\epsilon$ of the distance",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "51addc8bf66d3ecb1a59553d416c7ceb6e80d753",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "94fb63da222bf68a813b083c7238ffe969d259b1",
+              "date": "2026-12-27T16:56:07Z",
+              "subject": "[B.4] For depth $L\\geq 3$ the Hessian can miss the descent direction",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "1c23e395bb0c8ba2e3f52842d19dc4597c08978f",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3cb456df27ad846eed384c583eeab3bef4da33c5",
+              "date": "2026-12-27T16:56:06Z",
+              "subject": "[B.4] The cited theorem assumes full rank and distinct singular values",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "706929072c483ce49dd68cd260d12157bb44cb04",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5767a96de79527f75787756977cc0a67d68bddd9",
+              "date": "2026-12-27T16:56:06Z",
+              "subject": "[B.4] The orbit dimension $\\sum d_l^2$ holds under a condition, such as equal widths",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "87a25837d92254e04c8e5380d43740676d68cdcc",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "665f3b633e5984e97816db16d0421cea59c005f0",
+              "date": "2026-12-27T16:56:06Z",
+              "subject": "[B.4] Only $S=\\{1,\\ldots,k\\}$ gives the best rank-$k$ approximation",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "ff000577734af97e80070e48cd472b33b483082d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a6613f60056ae8a81d5179491162d8bdc35a4743",
+              "date": "2026-12-27T16:56:06Z",
+              "subject": "[B.4] The interpolating ODE belongs to random, not balanced, initialization",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0a777741aaf2e9278cb90499a3e1294c3a30c3cb",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7417cf5c32d0083719005b2ed6ac81bd2a1fb778",
+              "date": "2026-12-27T16:56:06Z",
+              "subject": "[B.4] The threshold is $\\sigma^2 n$, and the modes start at $\\sigma^2\\sqrt{n}$",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "71f462734c9a9e8e5614428e27bc000915301921",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "df6a8c044924127f4b107f7dc765ebcc76706892",
+              "date": "2026-12-27T16:56:06Z",
+              "subject": "[B.4] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "15c83056287d4ab3b372f7781640999323ca5f40",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "c8714484211a80d28d322f4cbf987e5c76b3b4a9",
+              "date": "2026-12-27T16:56:06Z",
+              "subject": "[B.4] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "3235f06bbe17160bbc98d694a744ca98391bf9e2",
           "status": "ok",
