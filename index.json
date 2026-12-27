@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:14:02.173Z",
+  "generatedAt": "2026-12-27T15:17:21.892Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -189,6 +189,97 @@
     },
     "ai-alignment-intro": {
       "versions": [
+        {
+          "tree": "98d1e3a1213b7214b7e9a009255eeca215cb7e98",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "892bca88de7d124df67743906703a8e8f8be6b48",
+              "date": "2026-12-27T15:14:34Z",
+              "subject": "[A.1] The first break lasts 10 minutes, not 15",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8fe475bf17e4fca4b4356059ba8eca1971c61c59",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5c16b37fa9c216bd181c7d1304af88cf2c472e0e",
+              "date": "2026-12-27T15:14:34Z",
+              "subject": "[A.1] Add the 16th map category: Capabilities research",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "769031c08ec12729caf14038c2a25d953efc21ad",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f16d75eb7bf5afd9a8a24147c2c83d841b4b639b",
+              "date": "2026-12-27T15:14:34Z",
+              "subject": "[A.1] The power-seeking theorem needs symmetries in the environment",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "94a5eb2bbfcf064c952867c1045180ac1f608912",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3cc79f62404ec6669f300dd48db0cd95a169d43e",
+              "date": "2026-12-27T15:14:34Z",
+              "subject": "[A.1] The impossibility of unhackable proxies needs the set of all policies",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "6e14a5ca5b790055c2ede36a8dce2ab2c71fe14a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e6467b7ca64969fa72fe124f2e9e7f71caeefa11",
+              "date": "2026-12-27T15:14:34Z",
+              "subject": "[A.1] Replace the PDFDrive copy of Bostrom's book by legal links",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "7630cb5dcca9c8b060f025919f5e49cc8e72c4b1",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "3d2c81445ebf4a8a96808ce1ca771ec378d4e220",
+              "date": "2026-12-27T15:14:34Z",
+              "subject": "[A.1] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0a421f88cf39fb2ee8539d53bf9aec547e3ee791",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "8f1ee12a2d0e0bb524f844f87999d3a85af0c9d0",
+              "date": "2026-12-27T15:14:34Z",
+              "subject": "[A.1] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "192d25c04da50f7a6f2491db4bd36e2f73748838",
           "status": "ok",
