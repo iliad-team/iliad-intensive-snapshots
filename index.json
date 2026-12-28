@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:37:47.323Z",
+  "generatedAt": "2026-12-28T01:44:57.143Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -1792,6 +1792,19 @@
     },
     "alignment-in-practice": {
       "versions": [
+        {
+          "tree": "de252dde49b754574e1806dab0fe1bdb435483d8",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "23da7af3eaa12d2ae6788738e6aec0df59fd5312",
+              "date": "2026-12-28T01:39:46Z",
+              "subject": "[A.2] 2 more corrections",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "558f52b11e5b5429e0985ae73d4cd68f1d27dd24",
           "status": "ok",
