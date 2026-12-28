@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:46:36.682Z",
+  "generatedAt": "2026-12-28T00:02:11.945Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -4410,6 +4410,331 @@
     },
     "debate": {
       "versions": [
+        {
+          "tree": "5c9e483f939afa1d621ad2f012530c287b8dec36",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "527c4712fab6096e194f0cdb5b16e44092b77ac3",
+              "date": "2026-12-27T23:58:27Z",
+              "subject": "[E.1] The debate goes on with the marginal probability of the chosen subclaim",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0de89aaa06890ac40a78231ae411621134a6b387",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "727f35c48325d7e23040ed656eb12bc051406338",
+              "date": "2026-12-27T23:58:27Z",
+              "subject": "[E.1] For $x\\notin L$, Bob's strategy may depend on Alice's table",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e5318a3b045b0787c12ed3838280fc9277b8e030",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a08ac76616192c4c9402d97dfd12a626741057f9",
+              "date": "2026-12-27T23:58:27Z",
+              "subject": "[E.1] Fresh randomness per copy: a table of distributions",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "038fd149344cc1f36e69b84e3832850a8f4bdeb8",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1dfa9433bc9dc828775983bd83d251ee74ae8749",
+              "date": "2026-12-27T23:58:27Z",
+              "subject": "[E.1] An input $x$ is not an element of the class EPC",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "d23effa2a509bca9dbfd3af5319342ab4e73297e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "889377edd072dfdd392d712177449e607af07d2b",
+              "date": "2026-12-27T23:58:27Z",
+              "subject": "[E.1] The string $b$ lists Bob's messages, not his whole strategy",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "96e3dd1654feee76b467840a34be942105172649",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "54a930c3dcb9b5aa697e85d9d87f22de06b9f190",
+              "date": "2026-12-27T23:58:27Z",
+              "subject": "[E.1] The class is called CX, as in its definition",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "8f9f477009c8761958c16ead62fe7a895d76c91a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "a55b05e7304c8c2e6eacab59fd821025e632bccf",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] Alice gives the exponentially long string only implicitly",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "af294de2b9d9dfb52739bba1c8efdd4cbd52c8d3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ece8ececa87495337e20caea17e25a5a28ec30df",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] The head's cell also records which transition $N$ takes",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "cc2d42488d05db50308cd7a5eae8b21872453d74",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0d1023a0fe9387b9ef79eb9829ae2bcb83e9325d",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] The space bound $s(n)$ has to be a polynomial",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "3b67b0bef67831468a875c0bf939c0acabcb3d91",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0bf53f647dd07c03b97e62bc05be5ab8049a9c65",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] $C_{\\mathrm{left}}$ and $C_{\\mathrm{right}}$ are configurations, not states",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "86c1d1255bdfa25b4b23808931ac216611f8633e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "dd47cd8bdf13d70b4ba95e402864fb21f2b1a837",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] One accepting configuration is an assumption",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b59814907856ed31f2528275c179d426cf1d6453",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7c85a71636042ce15f5408e7cf35885ff84461d9",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] The Cook-Levin formula has extra, existentially quantified variables",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b64a1dd6a2080d2cc9188d1ffd3652bdf21e1966",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1ed78f87f5990b403bb2e66e2342eab8ea2663c3",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] Amplification needs a gap of at least 1/poly(n)",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "b6c79f3d27896f7f01e61e54b3e7d2ab7f662438",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b20ca0a947e72fe1288091405f6364eeba0fdcb0",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] A probability of up to 1/3 is not negligible",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "aa5a5e56dbe94ce4c744286ff6fe8fdad68b5150",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "421bf760e0a124cb3a9a31c0dc1bea02fc7c902d",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] Definition of MA: Arthur is probabilistic, and Merlin's map was missing",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "dce5ff1d00799859cdeed013b38b2064b911a867",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "96e0e20f41705a07f24aa3fc49ebe6e7cf45fa84",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] Zero-knowledge proofs keep something from the other side, not from the prover",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "79a069a681097228e17c1cfc49cc9094a3b8fc73",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "dc88170ed16a446dcb52d9d2b59403cb1d09c7e8",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] Graph non-isomorphism is not *known* to be in NP",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "0c221dc6819e371c56a6ac45067b04fe5a26f63e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "5fbbb76402c93bbfd038055f53898c7ff9bd2602",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] That games have no small proofs is believed, not proved",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "03b2062138dec6094a456639b3b6cca3e1284ac9",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ab159b59cba423298e72f56c731064b64fcc0738",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] The hint now also asks about the compactness of the sphere",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "e89ac4ab92dc896a9e27ae50c5f47e77919d67a4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "293b41767abafbe530eed3656eccf7a7a0b67d97",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] The index of the orthogonal complements was off by one",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "07707c311ffac204d154a15a76df3249d07da6ab",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "89cec474d9b116c2971e5155a7b721dba9eaf50f",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] The heading stated the true theorem, the proof argues for its opposite",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "a6a9598c490b6bb749f2f33b447c776ee8f12eca",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "930654b55eec665b0c57c461c622906ffef66800",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] Two overlapping subsets are a cover, not a partition",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4f4da59186685daea9d9909825c1768eb1a8eb27",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "db4100d29f31bb1b41db0f38cc7b8ab1fa824103",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] The proof uses ordinary induction, not strong induction",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "87dbfc3fb8f27a1e4718cb3d71f8255e82ea5bf1",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0c91711d4d36d67e7d47d2168e74c116a44d7023",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "6260c9cb2dc652df65e49403971cfb3f89974b62",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "17d3cc5e2ca6667d5ada187f9414eca046aca4cc",
+              "date": "2026-12-27T23:58:26Z",
+              "subject": "[E.1] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "91f72ba65ab2fb3963e2b2f00b9abc9be11fe1bb",
           "status": "ok",
