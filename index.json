@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:32:09.345Z",
+  "generatedAt": "2026-12-28T02:39:09.073Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -11230,6 +11230,19 @@
     },
     "singular-learning-theory": {
       "versions": [
+        {
+          "tree": "bca227d90973e7f1ac120e275e16d70d2b43740b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "831bdae91c5e60dc908ae666acd055d47ea3c541",
+              "date": "2026-12-28T02:22:53Z",
+              "subject": "[B.3] 6 more corrections",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "f38d008e51a71350665aa19464dc4eca8e88c645",
           "status": "ok",
