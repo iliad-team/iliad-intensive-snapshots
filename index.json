@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:28:05.342Z",
+  "generatedAt": "2026-12-28T11:34:34.618Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -1831,6 +1831,19 @@
     },
     "alignment-in-practice": {
       "versions": [
+        {
+          "tree": "7ef929038e662020dd9a7bd2a2557bc52464bac0",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0672d4624fd3fec1f6a4b9489027dc3241c8712b",
+              "date": "2026-12-28T10:54:58Z",
+              "subject": "[A.2] Link OpenAI's report on the Hugging Face incident",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "de252dde49b754574e1806dab0fe1bdb435483d8",
           "status": "ok",
