@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:04:38.082Z",
+  "generatedAt": "2026-12-28T11:07:21.393Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -9363,6 +9363,19 @@
     },
     "prerequisites": {
       "versions": [
+        {
+          "tree": "e4f3efc1daef52d407d54fa0347e0cd77b3cee9e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f9a07890d2f43792c02742d940c3eb0c5930d068",
+              "date": "2026-12-28T10:54:56Z",
+              "subject": "[0] Linear Algebra Done Right: link the free fourth edition",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "ff3d7f8cea642c276b8f695d0ed72d0d7c12b97c",
           "status": "ok",
