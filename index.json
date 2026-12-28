@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:02:05.426Z",
+  "generatedAt": "2026-12-28T12:06:31.311Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -7706,6 +7706,19 @@
     },
     "optimization-thermodynamics": {
       "versions": [
+        {
+          "tree": "025ae5f8dac829844b107233146f582101816242",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b08880a59264d657531ebb87617611c665fa71e4",
+              "date": "2026-12-28T10:55:41Z",
+              "subject": "[D.4] Two sources get their links",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "d9bb532078aaad548755bca954d78ac2b56d28a3",
           "status": "ok",
