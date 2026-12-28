@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:16:51.277Z",
+  "generatedAt": "2026-12-28T03:27:03.023Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -11030,6 +11030,19 @@
     },
     "reward-learning-theory": {
       "versions": [
+        {
+          "tree": "31a24a28603a4bd7c0f62574bf37deaa24071f09",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "f64dd6531262992d003736759b6a8badb9527522",
+              "date": "2026-12-28T02:33:05Z",
+              "subject": "[A.4] 2 more corrections",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "dde770dd2276296085d5e46ca2a9166958c29dc9",
           "status": "ok",
