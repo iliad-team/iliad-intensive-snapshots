@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:45:51.504Z",
+  "generatedAt": "2026-12-28T14:52:15.119Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -9823,6 +9823,19 @@
     },
     "qft": {
       "versions": [
+        {
+          "tree": "9151bded3e0806061b790b4a88f8834b42cefed6",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "44da7bd1fc9897908cd0dc95e551d7f890740f73",
+              "date": "2026-12-28T13:58:35Z",
+              "subject": "[B.6] Cite parts, items and sections by label, not by a typed number",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "0d5316e20b556d26f44d490b26e6247964ee497d",
           "status": "ok",
