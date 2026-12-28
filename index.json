@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:21:48.009Z",
+  "generatedAt": "2026-12-28T00:42:01.369Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -14145,6 +14145,110 @@
     },
     "worst-case-interp": {
       "versions": [
+        {
+          "tree": "1267fc43289016406edb1c38260391db5fe8ffd2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "4d6ccfaa1c93444e2dfeed1f4bde50be9221a5de",
+              "date": "2026-12-28T00:38:55Z",
+              "subject": "[E.3] The growth rates $d^2$ and $d$ count inputs, not FLOPs",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "275aef3102a09949ecf34431895a032a8d6df0e2",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "167605a8740133058b773337dc12d8ea33b65bd4",
+              "date": "2026-12-28T00:38:55Z",
+              "subject": "[E.3] The symmetry proof left out the loss and the label",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "31aa990841b94318e5ea261bdfa8d6653b945737",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b3add28c3c23a47ac2378b1974ee908f80e112c5",
+              "date": "2026-12-28T00:38:55Z",
+              "subject": "[E.3] Missing brackets in the sum, and g(t1, t1) instead of g(2·t1.E)",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "214bb68f671023a66dc91667ae9721aea6c58bfc",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "e9090448cb86c207ecf639732bd1872bf2c99f60",
+              "date": "2026-12-28T00:38:55Z",
+              "subject": "[E.3] The empty last section now says where to read on",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "67fe739d88e8ac2a3a938b489ec0aa32ac69d022",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "0a5383001646681d7137e4658779ca4c7d43d835",
+              "date": "2026-12-28T00:38:55Z",
+              "subject": "[E.3] The axis labelled \"Compression\" runs from compressed to uncompressed",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "58f4fcce783085d96e9e29a841bd77cb4412b28b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "42716041100f3ab500bc1e6bd9004c0bf3a6527c",
+              "date": "2026-12-28T00:38:55Z",
+              "subject": "[E.3] The four subsets of token triples didn't cover all inputs",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "9dfb8eab1b6d1da948169b13305ef96b36769efb",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "afdb24037c2b614c0facf77e65c329cb2d4eddc3",
+              "date": "2026-12-28T00:38:55Z",
+              "subject": "[E.3] Correct citations, links and references",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "fa8ffae7235bccb80686713fe67aa740f93e3588",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "74419b0e32ca7b61a352336df6f0267ed24e6c73",
+              "date": "2026-12-28T00:38:55Z",
+              "subject": "[E.3] Fix typos and small language slips",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "ac86e11ca496bc7376b80747e8c7ffe9a0801876",
           "status": "failed",
