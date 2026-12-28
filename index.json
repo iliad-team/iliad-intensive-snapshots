@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:52:24.253Z",
+  "generatedAt": "2026-12-28T14:00:31.241Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -9018,6 +9018,19 @@
     "preferences-to-rewards": {
       "versions": [
         {
+          "tree": "b47d8be947c440bc45437be2ea15579d0c008144",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "89f4e9a123c8100b594d76d69fbfa58d43c36cc4",
+              "date": "2026-12-28T13:49:02Z",
+              "subject": "[D.1] Cite parts, items and sections by label, not by a typed number",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
           "tree": "df1c6f8ab62bdb48f65619817e193f241455686e",
           "status": "ok",
           "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
@@ -11174,6 +11187,19 @@
     "reward-learning-theory": {
       "versions": [
         {
+          "tree": "505f3a283e3d59e97ecb98cd514540da5444ee2e",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "1cec75fb3098ce67f3a828ed14be2397dcabf6ff",
+              "date": "2026-12-28T13:50:27Z",
+              "subject": "[A.4] Link to the day instead of typing its code",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
           "tree": "31a24a28603a4bd7c0f62574bf37deaa24071f09",
           "status": "ok",
           "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
@@ -11477,6 +11503,19 @@
     },
     "singular-learning-theory": {
       "versions": [
+        {
+          "tree": "6f3d459f5c02e5ced713cf09500278c06d35dbcd",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "bf3883bc8cbf42270d64d6bb348ae2bb0b2c8135",
+              "date": "2026-12-28T13:50:43Z",
+              "subject": "[B.3] Cite parts, items and sections by label, not by a typed number",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "104fe0c1580485bac028398280089ada564e4cde",
           "status": "ok",
