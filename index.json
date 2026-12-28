@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:00:31.241Z",
+  "generatedAt": "2026-12-28T14:09:53.191Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -21,6 +21,19 @@
     },
     "agent-foundations": {
       "versions": [
+        {
+          "tree": "bfbbcbb1ff2d951ea8a6158be21a8ffcab328b80",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7ce295a4a9d5ab6579595dbdb274c761cb747e3f",
+              "date": "2026-12-28T13:49:03Z",
+              "subject": "[D.4] Cite parts, items and sections by label, not by a typed number",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "4b7d3499dadf239f7113d8603494b04cebaacef9",
           "status": "ok",
@@ -8115,6 +8128,19 @@
     },
     "policy-gradients-misgeneralization": {
       "versions": [
+        {
+          "tree": "e9ea6501986cbe17d480889b44a00978ab1fecac",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "244f47b86991050b5201cba81c86e3d8a2c3a779",
+              "date": "2026-12-28T13:50:29Z",
+              "subject": "[D.2] Link to the day instead of typing its code",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "dddd715ee124858160e5d42036b2c91aacc61a3d",
           "status": "ok",
