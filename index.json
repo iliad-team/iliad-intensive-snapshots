@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:06:31.311Z",
+  "generatedAt": "2026-12-28T12:09:24.967Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -6081,6 +6081,19 @@
     },
     "intro-to-ml-engineering": {
       "versions": [
+        {
+          "tree": "7bd8ac25674fd39727d91d13bec74ae4b0eff7da",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b4c4a737d1bdb964d741b46c504c0e0f638cbea6",
+              "date": "2026-12-28T10:56:28Z",
+              "subject": "[C.1] The PPO slide names its paper",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "613e3bc1a92e89acc780637cede8ab077333b485",
           "status": "ok",
