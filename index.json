@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:22:05.257Z",
+  "generatedAt": "2026-12-28T11:28:05.342Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -13124,6 +13124,19 @@
     },
     "steganography": {
       "versions": [
+        {
+          "tree": "7776799336b93440090a6615a7ef8493a436c802",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d7565eced758853af9c146b130698fc2569234b5",
+              "date": "2026-12-28T11:19:47Z",
+              "subject": "[E.2] Part (f) gets its solution",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "53018523b936719a158c673b1aadd041aedca674",
           "status": "ok",
