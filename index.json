@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:42:01.369Z",
+  "generatedAt": "2026-12-28T01:37:47.323Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -345,6 +345,19 @@
     },
     "ai-alignment-intro": {
       "versions": [
+        {
+          "tree": "46d881269d66e0a4ffe1b43e75043674aec8e9cc",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "7fce314d9bb4484e802d6ce4aaac2debee5284dc",
+              "date": "2026-12-28T01:34:27Z",
+              "subject": "[A.1] Inner alignment compares with the training objective, not the intended one",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "9797fbc4b3d1d7b396d063107f60930b5d3e26e5",
           "status": "ok",
