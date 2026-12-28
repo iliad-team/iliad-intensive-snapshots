@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:47:26.826Z",
+  "generatedAt": "2026-12-28T02:54:04.085Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -12981,6 +12981,32 @@
     },
     "steganography": {
       "versions": [
+        {
+          "tree": "53018523b936719a158c673b1aadd041aedca674",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "59c8e6361d981b91292aad7cfa5456364211aa66",
+              "date": "2026-12-28T02:29:31Z",
+              "subject": "[E.2] The last lines of nine slides lay below the page",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "417097c49e91d97f1d69f9c718e3ec2f3434e2a3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "ff07b827d12b2eaf18bf23f7781d1cfb9cff8562",
+              "date": "2026-12-28T02:21:18Z",
+              "subject": "[E.2] Vocabularies range from 32,000 to about 256,000 tokens",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "754749387f351893fc2080cc7e98e65f6c8bb0ef",
           "status": "ok",
