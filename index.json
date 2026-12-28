@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:06:01.085Z",
+  "generatedAt": "2026-12-28T03:11:58.086Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -7406,6 +7406,32 @@
     },
     "open-source-game-theory": {
       "versions": [
+        {
+          "tree": "4b2032abd906d4cf1b55133aa762c1461eef742b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "6975353b3db41c58a104aa15b0d38f75f66bb021",
+              "date": "2026-12-28T02:33:05Z",
+              "subject": "[D.5] Choosing the selection rule is a coordination problem, but no bargaining problem",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
+          "tree": "4fcc35492f87c09b59ba522ebae3ec671131ef04",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "fb597f56b828a5d01c2b6538e4e3176ccb8d0743",
+              "date": "2026-12-28T02:30:31Z",
+              "subject": "[D.5] The last query, opp.source, is cut off in the PDF",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "0baf8175680f9424164b5e464f9503489c3157c2",
           "status": "ok",
