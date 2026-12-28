@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:17:07.328Z",
+  "generatedAt": "2026-12-28T14:27:04.042Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -3762,6 +3762,19 @@
     "data-attribution": {
       "versions": [
         {
+          "tree": "66167c8f66dde01c37232d3c08c1a92b6c64ae09",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "54c4d1f23bbd0ef5f1f064e9facc569ae5f28498",
+              "date": "2026-12-28T13:53:17Z",
+              "subject": "[B.5] Cite parts, items and sections by label, not by a typed number",
+              "author": "David Quarel"
+            }
+          ]
+        },
+        {
           "tree": "4b2f28e314173bac18c916049e3e0886f7bd93f8",
           "status": "ok",
           "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
@@ -7233,6 +7246,19 @@
     },
     "mysteries-of-deep-learning": {
       "versions": [
+        {
+          "tree": "ffc538561c4123d788f0920a4a83f9088b894522",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2794efff982d0aa1dafc9c392034864a610ea962",
+              "date": "2026-12-28T13:50:29Z",
+              "subject": "[B.2] Link to the day instead of typing its code",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "c991287d7421f6a06d1bbfa9808487942db34b74",
           "status": "ok",
