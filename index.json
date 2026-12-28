@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:54:04.085Z",
+  "generatedAt": "2026-12-28T03:00:02.327Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -21,6 +21,19 @@
     },
     "agent-foundations": {
       "versions": [
+        {
+          "tree": "4b7d3499dadf239f7113d8603494b04cebaacef9",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "2909749ea8b8d10dcc5146bc0dad83538e146868",
+              "date": "2026-12-28T02:30:20Z",
+              "subject": "[D.4] The PDF loses nine lines at the bottom of page 15",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "de632252102b7eccedff4fc398583cb8bab2bd34",
           "status": "ok",
@@ -7602,6 +7615,19 @@
     },
     "optimization-thermodynamics": {
       "versions": [
+        {
+          "tree": "d9bb532078aaad548755bca954d78ac2b56d28a3",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "199e346b4ff71063699681c1fcfca31ea9be4e98",
+              "date": "2026-12-28T02:20:54Z",
+              "subject": "[D.4] The footnote names an expression that the definition doesn't show",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "fe0d0449e09082cedb4096513322ead2ae3a181f",
           "status": "ok",
