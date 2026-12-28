@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:27:04.042Z",
+  "generatedAt": "2026-12-28T14:36:11.082Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -2692,6 +2692,19 @@
     },
     "computational-mechanics": {
       "versions": [
+        {
+          "tree": "ef506d67aa0328093bbeff68892b8b22ef8fb07b",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "915bd220dda4a69db99ed813b3f56dbbc742e73c",
+              "date": "2026-12-28T13:59:57Z",
+              "subject": "[C.3] Cite parts, items and sections by label, not by a typed number",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "32500c2e1e06d70902a5a5ed6620db7ac6c5d4cd",
           "status": "ok",
@@ -14551,6 +14564,19 @@
     },
     "world-models": {
       "versions": [
+        {
+          "tree": "dc24b2b6034cd7cb181ecfffa9fcab8b24e5ffc4",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "693d18b94ca807509189929f4dc26fdba1dc281c",
+              "date": "2026-12-28T13:50:28Z",
+              "subject": "[D.7] Link to the day instead of typing its code",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "5b8cdd2a19a503bce266a833b13cb632e907bf3c",
           "status": "ok",
