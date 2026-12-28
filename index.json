@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:38:29.806Z",
+  "generatedAt": "2026-12-28T11:46:44.042Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -7194,6 +7194,19 @@
     },
     "mysteries-of-deep-learning": {
       "versions": [
+        {
+          "tree": "c991287d7421f6a06d1bbfa9808487942db34b74",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "d762798ebcc6a8c01c8027a8c998e7694aeff51a",
+              "date": "2026-12-28T10:55:01Z",
+              "subject": "[B.2] Understanding Machine Learning: also link the authors' free copy",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "936850ec130bc22d54139c0c5f69f5f70354e742",
           "status": "ok",
