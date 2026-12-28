@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:27:03.023Z",
+  "generatedAt": "2026-12-28T11:04:38.082Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -8037,6 +8037,19 @@
     },
     "policy-gradients-misgeneralization": {
       "versions": [
+        {
+          "tree": "dddd715ee124858160e5d42036b2c91aacc61a3d",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "cd7e902860f4430593beada4bbe6179a4e510f96",
+              "date": "2026-12-28T10:54:05Z",
+              "subject": "[D.2] Say in which setup shaping speeds up learning",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "c07552f35779bcfebd4b71830b2326690c6a2e41",
           "status": "ok",
