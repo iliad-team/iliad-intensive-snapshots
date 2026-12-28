@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:46:44.042Z",
+  "generatedAt": "2026-12-28T12:02:05.426Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -11425,6 +11425,19 @@
     },
     "singular-learning-theory": {
       "versions": [
+        {
+          "tree": "104fe0c1580485bac028398280089ada564e4cde",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "356300f84edcc71d7da43a2a17db68ff45f00bc0",
+              "date": "2026-12-28T10:59:42Z",
+              "subject": "[B.3] Lau's thesis gets its link",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "bca227d90973e7f1ac120e275e16d70d2b43740b",
           "status": "ok",
