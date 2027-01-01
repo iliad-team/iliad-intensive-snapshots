@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:52:15.119Z",
+  "generatedAt": "2027-01-01T13:26:21.762Z",
   "pipelineCommit": "5f42530397a09f663973f38c5c76367de5ed5b4f",
   "pages": {
     "abstractions-and-latents": {
@@ -4566,6 +4566,19 @@
     },
     "debate": {
       "versions": [
+        {
+          "tree": "c6ac4ac770844925ced01d23bb74e12fb8d1f88a",
+          "status": "ok",
+          "pipeline": "5f42530397a09f663973f38c5c76367de5ed5b4f",
+          "commits": [
+            {
+              "sha": "b23400ddafafb33721dd7f0efaa70cf3bfc2f06d",
+              "date": "2027-01-01T13:21:45Z",
+              "subject": "[E.1] Solutions for the 17 exercises",
+              "author": "David Quarel"
+            }
+          ]
+        },
         {
           "tree": "5c9e483f939afa1d621ad2f012530c287b8dec36",
           "status": "ok",
